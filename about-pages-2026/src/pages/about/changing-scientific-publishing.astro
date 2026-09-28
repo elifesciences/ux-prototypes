@@ -1,0 +1,278 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHeader from '../../components/PageHeader.astro';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+
+<BaseLayout title="Changing scientific publishing">
+  <PageHeader
+    title="Changing scientific publishing"
+    intro="Reliance on journal name and impact factor as proof of the quality and rigour of research has led to a system built for profit over the needs of researchers. At eLife, we're working to make research assessment better for scientists, and better for science."
+  />
+
+  <main class="page-content">
+    <div class="page-inner">
+      <div class="content-sections">
+
+        <!-- Quote: Tim Behrens -->
+        <div class="quote-block">
+          <div class="quote-block__photo-wrap">
+            <div class="quote-block__photo" aria-hidden="true">
+              <img src="/assets/1.tim.png" alt="Tim Behrens" class="quote-block__photo-img" />
+            </div>
+          </div>
+          <div class="quote-block__body">
+            <blockquote class="quote-block__text">
+              eLife is proof that publishing can be better for science. For too long, where a paper is published has mattered more than what it actually said, and researchers lose time and control over their work to satisfy greedy publishers. The eLife Model turns that around by giving every paper a fairer judgement of its significance and rigour, so the science can speak for <span class="quote-end">itself.</span>
+            </blockquote>
+            <p class="quote-block__attribution">Tim Behrens – eLife Editor-in-Chief</p>
+          </div>
+        </div>
+
+        <!-- Text: A commitment to making science better -->
+        <div class="text-section">
+          <h2 class="text-section__heading">A commitment to making science better</h2>
+          <div class="text-section__body">
+            <p>At eLife, we believe that the value of published research is demonstrated by the quality of the science, not the name of the journal that publishes it. Rejecting research to maintain exclusivity and prestige has created a system that is harmful for researchers and bad for science.</p>
+            <p>That's why we publish every paper we send for peer review, and provide an assessment by editors of the significance of the findings and the strength of evidence reported in the research. This changes the role of publishers from "gatekeepers" focussed on profit and prestige, to "curators" with a responsibility to evaluate research fairly and consistently.</p>
+            <p>This benefits not only our readers, but provides our authors with a better judgement of the qualities of their research than just where they have been published. We call on employers, funders and institutions to follow suit, and judge research by its merits, not metrics.</p>
+          </div>
+        </div>
+
+        <!-- Quote: Erin O'Shea -->
+        <div class="quote-block">
+          <div class="quote-block__photo-wrap">
+            <div class="quote-block__photo" aria-hidden="true">
+              <img src="/assets/2.erin.png" alt="Erin O'Shea" class="quote-block__photo-img" />
+            </div>
+          </div>
+          <div class="quote-block__body">
+            <blockquote class="quote-block__text">
+              If we're to fulfil the public promise of science – new knowledge to benefit all – we need to share research, including scholarly peer reviews, openly. We need to innovate in ways that prioritize research progress and quality of peer review over journal selectivity and prestige. We need to create systems that reward scientists for making choices for the greater good. HHMI enthusiastically supports the eLife <span class="quote-end">model.</span>
+            </blockquote>
+            <p class="quote-block__attribution">Erin O'Shea – President, Howard Hughes Medical Institute</p>
+          </div>
+        </div>
+
+        <!-- Text: More meaningful assessment -->
+        <div class="text-section">
+          <h2 class="text-section__heading">More meaningful assessment</h2>
+          <div class="text-section__body">
+            <p>eLife Assessments are included at the top of each paper we publish, and are written by Editors that handled the peer review process, usually in cooperation with the reviewers or after consideration of their evaluation of the research.</p>
+            <p>Each assessment uses a standardized vocabulary to describe the significance of the findings—ranging from landmark to useful—and the strength of the evidence—from exceptional to inadequate. This ensures that any reader can quickly see eLife's evaluation of the rigor and potential impact of the research, informed by expert peer reviewers.</p>
+            <p>The eLife assessment reflects the consensus (or constructive disagreement) reached by the Senior Editor and Reviewing Editor in consultation with the peer reviewers. Authors also receive private recommendations from reviewers and can decide the revisions they choose to make to improve their research, without fear of rejection.</p>
+          </div>
+        </div>
+
+        <!-- Quote: Kamran Naim -->
+        <div class="quote-block">
+          <div class="quote-block__photo-wrap">
+            <div class="quote-block__photo" aria-hidden="true">
+              <img src="/assets/3.kamran.png" alt="Kamran Naim" class="quote-block__photo-img" />
+            </div>
+          </div>
+          <div class="quote-block__body">
+            <blockquote class="quote-block__text">
+              It's encouraging to see the increased interest and momentum on community-driven open-access models, as well as the increased recognition, adoption and support of the publish-review-curate (PRC) model employed by eLife to bring greater transparency and integrity to scientific publishing. It's time to disrupt the wider landscape and accelerate towards an open <span class="quote-end">future.</span>
+            </blockquote>
+            <p class="quote-block__attribution">Kamran Naim – CERN and eLife Board of Directors</p>
+          </div>
+        </div>
+
+        <!-- Text: Backed by funders and institutions -->
+        <div class="text-section">
+          <h2 class="text-section__heading">Backed by funders and institutions</h2>
+          <div class="text-section__body">
+            <p>[Add something here to do with demonstrating the increased support from funders and institutions that help to build confidence that eLife papers are recognised as proper, high quality research objects.]</p>
+            <p>[Maybe we want to link to some of the blog posts and other content we have put out in the past related to this. e.g. The ReAct project drafted a doc with a list of press releases from different institutions that publicly showed support.]</p>
+          </div>
+        </div>
+
+        <!-- CTA: Show your support -->
+        <div class="support-cta">
+          <div class="support-cta__text">
+            <h2 class="support-cta__heading">Show your support</h2>
+            <p class="support-cta__body">We're asking members of the research and open science communities to sign their support for eLife and our mission to reform research assessment. You can add your name to a public list of supporters, or sign up anonymously.</p>
+          </div>
+          <a href="#" class="btn-solid">Be a champion for change</a>
+        </div>
+
+      </div>
+    </div>
+  </main>
+</BaseLayout>
+
+<style>
+  .page-content {
+    width: 100%;
+  }
+
+  .page-inner {
+    max-width: 1096px;
+    margin: 0 auto;
+    padding: 0 48px;
+  }
+
+  .content-sections {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 120px;
+    padding-top: 120px;
+    padding-bottom: 120px;
+  }
+
+  /* ---- Quote blocks ---- */
+  .quote-block {
+    display: flex;
+    align-items: center;
+    gap: 96px;
+    width: 100%;
+    position: relative;
+  }
+
+  .quote-block__photo-wrap {
+    flex-shrink: 0;
+    padding-top: 6px;
+  }
+
+  .quote-block__photo {
+    width: 179px;
+    height: 179px;
+    border-radius: 50%;
+    overflow: hidden;
+    background: #ebebeb;
+  }
+
+  .quote-block__photo-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .quote-block__body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    position: relative;
+  }
+
+  .quote-block__text {
+    font-size: 18px;
+    font-weight: var(--weight-semibold);
+    line-height: 30px;
+    color: var(--color-elife-blue-dark);
+    position: relative;
+    padding-top: 40px;
+  }
+
+  .quote-block__text::before {
+    content: '\201C';
+    position: absolute;
+    top: 12px;
+    left: -40px;
+    font-size: 60px;
+    line-height: 1;
+    color: var(--color-elife-blue);
+    font-weight: var(--weight-regular);
+  }
+
+  .quote-end::after {
+    content: '\201D';
+    display: inline-block;
+    font-size: 60px;
+    line-height: 0;
+    vertical-align: -24px;
+    margin-left: 12px;
+    color: var(--color-elife-blue);
+    font-weight: var(--weight-regular);
+  }
+
+  .quote-block__attribution {
+    font-size: 16px;
+    font-weight: var(--weight-semibold);
+    line-height: 24px;
+    color: #0b70b9;
+  }
+
+  /* ---- Text sections ---- */
+  .text-section {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+    padding: 72px 144px;
+  }
+
+  .text-section__heading {
+    font-size: 26px;
+    font-weight: var(--weight-semibold);
+    line-height: 32px;
+    color: var(--color-elife-blue-dark);
+  }
+
+  .text-section__body {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    font-size: 18px;
+    font-weight: var(--weight-regular);
+    line-height: 32px;
+    color: var(--color-black);
+  }
+
+  /* ---- Support CTA box ---- */
+  .support-cta {
+    width: 100%;
+    background: var(--color-bg-surface);
+    border-radius: 20px;
+    padding: 72px 96px;
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+    align-items: flex-start;
+  }
+
+  .support-cta__text {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .support-cta__heading {
+    font-size: 24px;
+    font-weight: var(--weight-semibold);
+    line-height: 32px;
+    color: var(--color-elife-blue-dark);
+  }
+
+  .support-cta__body {
+    font-size: 18px;
+    font-weight: var(--weight-regular);
+    line-height: 30px;
+    color: var(--color-elife-blue-dark);
+  }
+
+  /* ---- Shared button ---- */
+  .btn-solid {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 20px;
+    background: var(--color-elife-blue-dark);
+    color: #fff;
+    font-size: 16px;
+    font-weight: var(--weight-semibold);
+    line-height: 24px;
+    border-radius: 12px;
+    white-space: nowrap;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  .btn-solid:hover {
+    background: #062f6b;
+  }
+</style>

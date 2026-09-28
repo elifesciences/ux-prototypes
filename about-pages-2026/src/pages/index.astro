@@ -1,0 +1,165 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+
+<BaseLayout title="Home" navVariant="blue">
+  <!-- Hero Banner -->
+  <section class="hero">
+    <div class="hero__inner">
+      <div class="hero__content">
+        <h1 class="hero__heading">
+          Making peer review and publishing
+          <span class="hero__heading-accent"> better for science</span>
+        </h1>
+        <div class="hero__actions">
+          <a href="#" class="btn btn--primary-dark">Browse the latest research</a>
+          <a href={`${base}/about`} class="btn btn--ghost">Learn more about eLife</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Subject Picker -->
+  <section class="picker">
+    <div class="picker__inner">
+      <div class="picker__header">
+        <span class="picker__label">Categories</span>
+      </div>
+      <div class="picker__grid">
+        <ul class="picker__col" role="list">
+          <li><a href="#" class="picker__item">Biochemistry and Chemical Biology</a></li>
+          <li><a href="#" class="picker__item">Cancer Biology</a></li>
+          <li><a href="#" class="picker__item">Cell Biology</a></li>
+          <li><a href="#" class="picker__item">Chromosomes and Gene Expression</a></li>
+          <li><a href="#" class="picker__item">Computational and Systems Biology</a></li>
+          <li><a href="#" class="picker__item">Developmental Biology</a></li>
+        </ul>
+        <ul class="picker__col" role="list">
+          <li><a href="#" class="picker__item">Ecology</a></li>
+          <li><a href="#" class="picker__item">Epidemiology and Global Health</a></li>
+          <li><a href="#" class="picker__item">Evolutionary Biology</a></li>
+          <li><a href="#" class="picker__item">Genetics and Genomics</a></li>
+          <li><a href="#" class="picker__item">Immunology and Inflammation</a></li>
+          <li><a href="#" class="picker__item">Medicine</a></li>
+        </ul>
+        <ul class="picker__col" role="list">
+          <li><a href="#" class="picker__item">Microbiology and Infectious Disease</a></li>
+          <li><a href="#" class="picker__item">Neuroscience</a></li>
+          <li><a href="#" class="picker__item">Physics of Living Systems</a></li>
+          <li><a href="#" class="picker__item">Plant Biology</a></li>
+          <li><a href="#" class="picker__item">Stem Cells and Regenerative Medicine</a></li>
+          <li><a href="#" class="picker__item">Structural Biology and Molecular Biophysics</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  /* ---- Hero ---- */
+  .hero {
+    background-color: var(--color-bg-light-blue);
+    background-image: url('/assets/hero-illustration.svg');
+    background-size: 515px auto;
+    background-position: 90% 100%;
+    background-repeat: no-repeat;
+    height: 510px;
+  }
+  .hero__inner {
+    max-width: var(--max-content);
+    margin: 0 auto;
+    padding: 0 var(--page-side-pad);
+    height: 100%;
+    display: flex;
+    align-items: center;
+  }
+  .hero__content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+    max-width: 610px;
+    position: relative;
+    z-index: 1;
+  }
+  .hero__heading {
+    font-size: var(--text-hero);
+    font-weight: var(--weight-semibold);
+    line-height: var(--leading-hero);
+    color: var(--color-elife-blue-dark);
+  }
+  .hero__heading-accent {
+    color: var(--color-elife-blue);
+  }
+  .hero__actions {
+    display: flex;
+    gap: var(--space-3);
+  }
+
+  /* ---- Buttons ---- */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 20px;
+    border-radius: var(--radius-card);
+    font-size: 16px;
+    font-weight: var(--weight-semibold);
+    line-height: 24px;
+    white-space: nowrap;
+    cursor: pointer;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  .btn--primary-dark {
+    background: var(--color-elife-blue-dark);
+    color: #fff;
+  }
+  .btn--ghost {
+    background: var(--color-elife-blue-tint);
+    color: var(--color-elife-blue-dark);
+  }
+
+  /* ---- Subject Picker ---- */
+  .picker {
+    border-bottom: 1px solid var(--color-bg-white);
+  }
+  .picker__inner {
+    max-width: var(--max-content);
+    margin: 0 auto;
+    padding: var(--space-7) var(--page-side-pad);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+  .picker__header {
+    padding: 8px 0;
+  }
+  .picker__label {
+    font-size: var(--text-base);
+    font-weight: var(--weight-semibold);
+    color: var(--color-black);
+  }
+  .picker__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-6);
+    width: 100%;
+  }
+  .picker__col {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .picker__item {
+    font-size: var(--text-base);
+    font-weight: var(--weight-semibold);
+    color: var(--color-elife-blue-dark);
+    line-height: 30px;
+    display: block;
+  }
+  .picker__item:hover {
+    text-decoration: underline;
+  }
+</style>

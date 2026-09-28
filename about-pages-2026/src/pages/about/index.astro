@@ -1,0 +1,505 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+
+<BaseLayout title="About eLife">
+  
+  <!-- Page Header -->
+  <div class="page-header">
+    <div class="page-header__title-block">
+      <h1 class="page-title">About eLife</h1>
+      <div class="page-title-accent"></div>
+    </div>
+    <p class="page-intro">
+      [A much shorter intro, maybe two lines, along the lines of "eLife is a non-profit publisher that..."]
+    </p>
+  </div>
+
+  <!-- Main content sections -->
+  <div class="about-content">
+    <div class="about-inner">
+
+      <!-- 1. Mission -->
+      <section class="section section--mission section--two-col">
+        <div class="section__text">
+          <div class="section__text-body">
+            <h2 class="section__heading">Moving science beyond metrics</h2>
+            <p class="section__body">At eLife, we believe that the value of published research is demonstrated by the quality of the science, not the name of the journal that publishes it. Rejecting research to maintain exclusivity and prestige has created a system that is harmful for researchers and bad for science.</p>
+          </div>
+          <a href={`${base}/about/changing-scientific-publishing`} class="btn-solid">Why we're changing scientific publishing</a>
+        </div>
+        <div class="section__image-placeholder" aria-hidden="true"></div>
+      </section>
+
+      <!-- 2. eLife Model -->
+      <section class="section section--model section--two-col">
+        <div class="section__text">
+          <div class="section__text-body">
+            <h2 class="section__heading">The eLife Model</h2>
+            <p class="section__body">Our peer-review and publishing model... [succinctly explain why it is different and better. Is the existing messaging good enough? Do we need to highlight the eLife Assessment more here?]</p>
+          </div>
+          <a href={`${base}/about/peer-review`} class="btn-solid">How Publishing with eLife works</a>
+        </div>
+        <div class="staircase" aria-label="The eLife publishing process">
+          <div class="staircase__step" style="--indent: 0px;">
+            <div class="staircase__connector">
+              <img src="/assets/staircase-1.svg" width="84" height="24" alt="" aria-hidden="true">
+              <span class="staircase__num">1</span>
+            </div>
+            <span class="staircase__label">Preprint submission</span>
+          </div>
+          <div class="staircase__step" style="--indent: 24px;">
+            <div class="staircase__connector">
+              <img src="/assets/staircase-2.svg" width="84" height="24" alt="" aria-hidden="true">
+              <span class="staircase__num">2</span>
+            </div>
+            <span class="staircase__label">Peer Review</span>
+          </div>
+          <div class="staircase__step" style="--indent: 48px;">
+            <div class="staircase__connector">
+              <img src="/assets/staircase-3.svg" width="84" height="24" alt="" aria-hidden="true">
+              <span class="staircase__num">3</span>
+            </div>
+            <span class="staircase__label">eLife version published</span>
+          </div>
+          <div class="staircase__step" style="--indent: 72px;">
+            <div class="staircase__connector">
+              <img src="/assets/staircase-4.svg" width="84" height="24" alt="" aria-hidden="true">
+              <span class="staircase__num">4</span>
+            </div>
+            <span class="staircase__label">Author revisions</span>
+          </div>
+          <div class="staircase__step" style="--indent: 96px;">
+            <div class="staircase__connector">
+              <img src="/assets/staircase-5.svg" width="84" height="24" alt="" aria-hidden="true">
+              <span class="staircase__num">5</span>
+            </div>
+            <span class="staircase__label">Version of Record</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Why publish with eLife? -->
+      <section class="section section--why">
+        <div class="section--why__header">
+          <h2 class="section__heading">Why publish with eLife?</h2>
+          <p class="section__body">[One line or maybe two about why researchers around the world publish with eLife]</p>
+        </div>
+        <div class="features">
+          <div class="feature">
+            <div class="feature__icon-wrap">
+              <img src="/assets/feature-rocket.svg" width="140" height="140" alt="" aria-hidden="true" class="feature__icon-img">
+            </div>
+            <div class="feature__text">
+              <h3 class="feature__title">Faster publication</h3>
+              <p class="feature__body">We publish every paper sent for review. Get an eLife version of your research usually within 96 days of submission.</p>
+            </div>
+          </div>
+          <div class="feature">
+            <div class="feature__icon-wrap">
+              <img src="/assets/feature-megaphone.svg" width="140" height="140" alt="" aria-hidden="true" class="feature__icon-img">
+            </div>
+            <div class="feature__text">
+              <h3 class="feature__title">You're in control</h3>
+              <p class="feature__body">Peer reviews are constructive and open, but you choose what to revise and when, without fear of rejection.</p>
+            </div>
+          </div>
+          <div class="feature">
+            <div class="feature__icon-wrap">
+              <img src="/assets/feature-trophy.svg" width="140" height="140" alt="" aria-hidden="true" class="feature__icon-img">
+            </div>
+            <div class="feature__text">
+              <h3 class="feature__title">Own your impact</h3>
+              <p class="feature__body">Move the focus of evaluation from journal reputation to the study itself, with an eLife Assessment.</p>
+            </div>
+          </div>
+        </div>
+        <a href={`${base}/about/why-publish-with-elife`} class="btn-solid">Why researchers choose eLife</a>
+      </section>
+
+      <!-- 4. Useful links -->
+      <section class="section section--links">
+        <h2 class="section--links__heading">Useful links</h2>
+        <div class="link-cards">
+          <a href="#" class="link-card">
+            <p class="link-card__title">Aims and scope</p>
+            <p class="link-card__desc">We welcome submissions in all areas of the life sciences and medicine.</p>
+          </a>
+          <a href="#" class="link-card">
+            <p class="link-card__title">Editors and people</p>
+            <p class="link-card__desc">Read about the experts handling submissions and peer-review at eLife.</p>
+          </a>
+          <a href={`${base}/author-guide`} class="link-card">
+            <p class="link-card__title">Author guide</p>
+            <p class="link-card__desc">Everything you need to know about publishing with eLife.</p>
+          </a>
+          <a href="#" class="link-card">
+            <p class="link-card__title">Reviewer guide</p>
+            <p class="link-card__desc">Information for reviewers and what to expect throughout our review process.</p>
+          </a>
+          <a href="#" class="link-card">
+            <p class="link-card__title">Institutional agreements</p>
+            <p class="link-card__desc">A guide to publishing agreements for institutions and funders.</p>
+          </a>
+          <a href="#" class="link-card">
+            <p class="link-card__title">For the press</p>
+            <p class="link-card__desc">Press releases, news and resources.</p>
+          </a>
+        </div>
+      </section>
+
+      <!-- 5. CTA Banner -->
+      <div class="cta-wrap">
+        <div class="cta-banner">
+          <div class="cta-banner__content">
+            <h2 class="cta-banner__heading">Get judged on merit, not metrics</h2>
+            <p class="cta-banner__body">eLife is faster, and gives a fairer assessment of the strengths and weaknesses of your work. Stop chasing metrics and start owning your impact.</p>
+            <a href={`${base}/publish-with-elife`} class="btn-solid">Publish with eLife</a>
+          </div>
+          <img src="/assets/about-cta-illustration.svg" width="462" height="375" alt="" aria-hidden="true" class="cta-banner__illustration">
+        </div>
+      </div>
+
+    </div><!-- /about-inner -->
+  </div><!-- /about-content -->
+
+</BaseLayout>
+
+<style>
+  /* ---- Page header ---- */
+  .page-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 72px;
+    padding: 72px var(--page-side-pad) 0;
+    text-align: center;
+    max-width: 1096px;
+    margin: 0 auto;
+  }
+  .page-header__title-block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 36px;
+  }
+  .page-title {
+    font-size: 36px;
+    font-weight: var(--weight-semibold);
+    line-height: 52px;
+    color: var(--color-elife-blue-dark);
+    white-space: nowrap;
+  }
+  .page-title-accent {
+    width: 120px;
+    height: 4px;
+    background: #2994d2;
+    border-radius: 10px;
+  }
+  .page-intro {
+    font-size: 16px;
+    font-weight: var(--weight-regular);
+    line-height: 28px;
+    color: var(--color-black);
+    max-width: 900px;
+    padding-bottom: 72px;
+  }
+
+  /* ---- Shared section styles ---- */
+  .about-content {
+    padding: 0;
+  }
+  .about-inner {
+    max-width: 1096px;
+    margin: 0 auto;
+    padding: 0 var(--page-side-pad);
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .section {
+    padding-top: 120px;
+    padding-bottom: 120px;
+  }
+  .section + .section {
+    border-top: 1px solid var(--color-border);
+  }
+
+  .section__heading {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+    color: var(--color-elife-blue-dark);
+  }
+  .section__body {
+    font-size: var(--text-base);
+    font-weight: var(--weight-regular);
+    line-height: 30px;
+    color: var(--color-black);
+  }
+
+  /* ---- Shared button ---- */
+  .btn-solid {
+    display: inline-flex;
+    align-items: center;
+    align-self: flex-start;
+    background: var(--color-elife-blue-dark);
+    color: #fff;
+    font-size: 16px;
+    font-weight: var(--weight-semibold);
+    line-height: 24px;
+    padding: 12px 20px;
+    border-radius: var(--radius-card);
+    white-space: nowrap;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  .btn-solid:hover {
+    opacity: 0.9;
+  }
+
+  /* ---- Shared two-column grid ---- */
+  .section--two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    align-items: start;
+  }
+  .section--two-col .section__text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 48px;
+    padding-top: 36px;
+  }
+  .section--two-col .section__text-body {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+  }
+
+  /* ---- Mission section ---- */
+  .section__image-placeholder {
+    flex-shrink: 0;
+    height: 340px;
+    background: var(--color-bg-surface);
+    border-radius: 20px;
+  }
+
+  /* ---- eLife Model section ---- */
+  .section--model {
+    /* layout from .section--two-col */
+  }
+
+  /* Staircase */
+  .staircase {
+    flex-shrink: 0;
+    background: var(--color-bg-surface);
+    border-radius: 20px;
+    padding: 56px 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  .staircase__step {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding-left: var(--indent);
+  }
+  .staircase__connector {
+    position: relative;
+    flex-shrink: 0;
+    width: 84px;
+    height: 24px;
+  }
+  .staircase__connector img {
+    display: block;
+    width: 84px;
+    height: 24px;
+  }
+  .staircase__num {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+  }
+  .staircase__label {
+    font-size: var(--text-base);
+    font-weight: var(--weight-semibold);
+    line-height: 24px;
+    color: var(--color-black);
+    white-space: nowrap;
+  }
+
+  /* ---- Why publish section ---- */
+  .section--why {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 72px;
+    text-align: center;
+  }
+  .section--why > .btn-solid {
+    align-self: center;
+  }
+  .section--why__header {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+  }
+  .section--why__header .section__body {
+    max-width: 700px;
+  }
+
+  .features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 48px;
+    width: 100%;
+  }
+  .feature {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    align-items: center;
+  }
+  .feature__icon-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 48px;
+    width: 100%;
+  }
+  .feature__icon-img {
+    width: 140px;
+    height: 140px;
+    flex-shrink: 0;
+    display: block;
+  }
+  .feature__text {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+  }
+  .feature__title {
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 30px;
+    color: var(--color-elife-blue-dark);
+    text-align: center;
+    width: 100%;
+  }
+  .feature__body {
+    font-size: var(--text-base);
+    font-weight: var(--weight-regular);
+    line-height: 28px;
+    color: var(--color-black);
+    text-align: center;
+    width: 100%;
+  }
+
+  /* ---- Useful links section ---- */
+  .section--links {
+    display: flex;
+    flex-direction: column;
+    gap: 37px;
+    align-items: center;
+    padding-top: 72px;
+  }
+  .section--links__heading {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 29px;
+    color: var(--color-elife-blue-dark);
+    text-align: center;
+  }
+  .link-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    width: 100%;
+  }
+  .link-card {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 24px 30px;
+    flex: 1 1 calc(33.33% - 16px);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    transition: border-color 0.15s;
+  }
+  .link-card:hover {
+    border-color: var(--color-elife-blue);
+  }
+  .link-card__title {
+    font-size: var(--text-base);
+    font-weight: var(--weight-semibold);
+    line-height: 28px;
+    color: var(--color-elife-blue-dark);
+  }
+  .link-card__desc {
+    font-size: var(--text-sm);
+    font-weight: var(--weight-regular);
+    line-height: 22px;
+    color: var(--color-black);
+  }
+
+  /* ---- CTA Banner ---- */
+  .cta-wrap {
+    padding-bottom: 100px;
+  }
+  .cta-banner {
+    background: var(--color-bg-surface);
+    border-radius: 20px;
+    padding: 72px 96px;
+    display: flex;
+    align-items: center;
+    gap: 73px;
+    position: relative;
+    overflow: hidden;
+  }
+  .cta-banner__content {
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+    max-width: 480px;
+    flex-shrink: 0;
+    position: relative;
+    z-index: 1;
+  }
+  .cta-banner__heading {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+    color: var(--color-elife-blue-dark);
+  }
+  .cta-banner__body {
+    font-size: 18px;
+    font-weight: var(--weight-regular);
+    line-height: 30px;
+    color: var(--color-elife-blue-dark);
+  }
+  .cta-banner__illustration {
+    position: absolute;
+    left: 538px;
+    top: 0;
+    height: 375px;
+    width: 462px;
+    display: block;
+  }
+</style>

@@ -1,0 +1,191 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+
+<BaseLayout title="Publishing with eLife">
+  <main class="page-content">
+    <div class="page-inner">
+
+      <!-- Page heading -->
+      <div class="page-heading">
+        <h1 class="page-heading__title">Publishing with eLife</h1>
+        <div class="page-heading__rule"></div>
+      </div>
+
+      <!-- Submit your research — full width -->
+      <div class="submit-card">
+        <div class="submit-card__text">
+          <h2 class="submit-card__heading">Submit your research</h2>
+          <div class="submit-card__body">
+            <p>Start a new submission, publish a revised version, or check the status of an existing submission.</p>
+            <p>We welcome new submissions in all areas of the life sciences and medicine, and ask that all submissions sent for peer review are also posted as a preprint.</p>
+          </div>
+        </div>
+        <a href="#" class="btn-arrow">
+          Go to eLife's submission system
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor" d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11H4z"/>
+          </svg>
+        </a>
+      </div>
+
+      <!-- Three utility link cards -->
+      <div class="link-cards">
+
+        <a href={`${base}/author-guide`} class="link-card">
+          <p class="link-card__heading">Read the author guide</p>
+          <p class="link-card__body">Full details of what's required and what to expect when publishing with eLife.</p>
+        </a>
+
+        <a href="#" class="link-card">
+          <p class="link-card__heading">Eligibility checker</p>
+          <p class="link-card__body">Check if your institution has an agreement with eLife that covers your publishing fee.</p>
+        </a>
+
+        <a href="#" class="link-card">
+          <p class="link-card__heading">Legacy submissions</p>
+          <p class="link-card__body">To submit Feature Articles or Scientific Correspondence, use our legacy system.</p>
+        </a>
+
+      </div>
+
+    </div>
+  </main>
+</BaseLayout>
+
+<style>
+  .page-content {
+    width: 100%;
+    padding: 80px 0 120px;
+  }
+
+  .page-inner {
+    max-width: 1096px;
+    margin: 0 auto;
+    padding: 0 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 64px;
+  }
+
+  /* ---- Page heading ---- */
+  .page-heading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 36px;
+  }
+
+  .page-heading__title {
+    font-size: 36px;
+    font-weight: var(--weight-semibold);
+    line-height: 52px;
+    color: var(--color-elife-blue-dark);
+    text-align: center;
+  }
+
+  .page-heading__rule {
+    width: 120px;
+    height: 4px;
+    background: #2994d2;
+    border-radius: 10px;
+  }
+
+  /* ---- Submit card (full width) ---- */
+  .submit-card {
+    background: #f2f8fc;
+    border-radius: 10px;
+    padding: 48px 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 48px;
+  }
+
+  .submit-card__text {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+    max-width: 560px;
+  }
+
+  .submit-card__heading {
+    font-size: 22px;
+    font-weight: var(--weight-semibold);
+    line-height: 32px;
+    color: var(--color-elife-blue-dark);
+  }
+
+  .submit-card__body {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .submit-card__body p {
+    font-size: 16px;
+    font-weight: var(--weight-regular);
+    line-height: 26px;
+    color: #212121;
+  }
+
+  /* ---- Arrow button ---- */
+  .btn-arrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    height: 58px;
+    padding: 14px 16px 14px 24px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: var(--weight-semibold);
+    line-height: 24px;
+    white-space: nowrap;
+    flex-shrink: 0;
+    background: var(--color-elife-blue-dark);
+    color: #fff;
+  }
+
+  .btn-arrow:hover {
+    opacity: 0.9;
+  }
+
+  /* ---- Link cards ---- */
+  .link-cards {
+    display: flex;
+    gap: 24px;
+    align-items: stretch;
+  }
+
+  .link-card {
+    flex: 1;
+    border: 1px solid #e2e6ea;
+    border-radius: 10px;
+    padding: 24px 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    text-decoration: none;
+    transition: border-color 0.15s, box-shadow 0.15s;
+  }
+
+  .link-card:hover {
+    border-color: #2994d2;
+    box-shadow: 0 2px 8px rgba(9, 61, 135, 0.08);
+  }
+
+  .link-card__heading {
+    font-size: 16px;
+    font-weight: var(--weight-semibold);
+    line-height: 28px;
+    color: var(--color-elife-blue-dark);
+  }
+
+  .link-card__body {
+    font-size: 14px;
+    font-weight: var(--weight-regular);
+    line-height: 22px;
+    color: #212121;
+  }
+</style>

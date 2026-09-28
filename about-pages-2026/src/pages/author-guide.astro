@@ -1,0 +1,208 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+
+<BaseLayout title="Author guide">
+  <PageHeader
+    title="Author guide"
+    intro="Everything you need to know about publishing with eLife — from first submission through to your final published article."
+  />
+
+  <main class="page-content">
+    <div class="page-inner">
+
+      <nav class="guide-nav" aria-label="Guide sections">
+        <ul class="guide-nav__list">
+          <li><a href="#aims-and-scope" class="guide-nav__link">Aims and scope</a></li>
+          <li><a href="#article-types" class="guide-nav__link">Article types</a></li>
+          <li><a href="#preprinting-submission" class="guide-nav__link">Preprinting and submission</a></li>
+          <li><a href="#decision-to-review" class="guide-nav__link">Decision to send for peer review</a></li>
+          <li><a href="#apcs-waivers" class="guide-nav__link">APCs, waivers, and institutional agreements</a></li>
+          <li><a href="#receiving-reviews" class="guide-nav__link">Receiving peer reviews</a></li>
+          <li><a href="#elife-assessments" class="guide-nav__link">eLife Assessments and terminology</a></li>
+          <li><a href="#revised-version" class="guide-nav__link">Submitting a revised version</a></li>
+          <li><a href="#vor" class="guide-nav__link">Version of Record</a></li>
+        </ul>
+      </nav>
+
+      <div class="guide-body">
+
+        <section class="guide-section" id="aims-and-scope">
+          <h2 class="guide-section__heading">Aims and scope</h2>
+          <p>eLife publishes outstanding research across the life sciences and biomedicine, with a particular focus on work that advances our understanding of biology in ways that are meaningful to researchers, clinicians, and the public. We welcome submissions from all career stages and geographies, provided the work meets our threshold for significance and rigour.</p>
+          <p>Our scope is broad: from molecular and cellular biology to ecology, neuroscience, genetics, and human disease. If you're unsure whether your work falls within scope, the best first step is to review our <a href={`${base}/about/aims-and-scope`}>aims and scope page</a> or reach out to the editorial team before submitting.</p>
+        </section>
+
+        <section class="guide-section" id="article-types">
+          <h2 class="guide-section__heading">Article types</h2>
+          <p>eLife publishes several article types to accommodate the full range of scientific output. Research Articles and Short Reports are the most common — presenting original findings supported by data. Tools and Resources articles describe new methods, software, or datasets that enable further research. We also publish Reviews, Editorials, and Feature articles that synthesise or comment on developments in the field.</p>
+          <p>If you're unsure which article type best fits your work, our editorial team can advise. Note that some article types have specific structural or length requirements — check the relevant section of this guide or contact us with questions.</p>
+        </section>
+
+        <section class="guide-section" id="preprinting-submission">
+          <h2 class="guide-section__heading">Preprinting and submission</h2>
+          <p>eLife strongly encourages authors to post a preprint before or at the time of submission. If you haven't already posted one, we can do it for you as part of the submission process — your work will appear on bioRxiv with a link to your eLife submission. Preprinting ensures your findings are available to the community immediately, regardless of where the peer review process leads.</p>
+          <p>To submit, you'll need a cover letter, your manuscript file, all figures and source data, and details of any competing interests or funding sources. If your work involves human participants, animals, or specific types of data, there may be additional requirements. A full checklist is available in our submission system to help you prepare.</p>
+        </section>
+
+        <section class="guide-section" id="decision-to-review">
+          <h2 class="guide-section__heading">Decision to send for peer review</h2>
+          <p>After submission, your manuscript is assessed by a Senior Editor and, where appropriate, a Reviewing Editor. This initial assessment considers whether the work is within scope, whether the claims are well-supported, and whether peer review is likely to add meaningful value. This stage typically takes one to two weeks.</p>
+          <p>If the editors decide not to send your work for peer review, you'll receive a brief explanation. If they do proceed, you'll be notified and the peer review process will begin. In either case, you won't be asked to revise your work at this stage — the decision is based solely on what you've submitted.</p>
+        </section>
+
+        <section class="guide-section" id="apcs-waivers">
+          <h2 class="guide-section__heading">APCs, waivers, and institutional agreements</h2>
+          <p>eLife charges an Article Processing Charge (APC) for accepted papers. The APC supports our editorial operations and keeps published content freely available to readers everywhere. Current APC rates, along with details of what's included, are listed on our pricing page.</p>
+          <p>We offer waivers and discounts for authors from low- and middle-income countries, and have agreements with a growing number of institutions and funders that cover APC costs directly. If you're unsure whether you're covered, check our institutional agreements list or contact our publishing team before submission.</p>
+        </section>
+
+        <section class="guide-section" id="receiving-reviews">
+          <h2 class="guide-section__heading">Receiving peer reviews and providing a response</h2>
+          <p>eLife uses a consultative peer review process: reviewers discuss their assessments with each other and the Reviewing Editor before finalising their reports. You'll receive a consolidated set of reviews along with a summary of the key points editors would like you to address.</p>
+          <p>Your response to the reviews is important. You can revise your manuscript, provide a point-by-point response, or do both. You're not required to make every change reviewers suggest — but you should explain your reasoning clearly when you disagree. Reviewers are not anonymous by default, and their reports will be published alongside your article.</p>
+        </section>
+
+        <section class="guide-section" id="elife-assessments">
+          <h2 class="guide-section__heading">eLife Assessments and terminology</h2>
+          <p>Every article published at eLife includes an eLife Assessment — a short, structured summary of the work's significance and the strength of the supporting evidence, written by the editors. Assessments use a defined set of terms (such as "landmark", "convincing", or "incomplete") that have specific meanings within our framework.</p>
+          <p>The Assessment is published as part of your article and is intended to help readers quickly understand how the work was evaluated. Authors can respond to their Assessment if they feel it misrepresents the work. A full glossary of Assessment terms and what they mean in practice is available on our peer review page.</p>
+        </section>
+
+        <section class="guide-section" id="revised-version">
+          <h2 class="guide-section__heading">Submitting a revised version</h2>
+          <p>Once you've addressed the peer review, you can submit a revised version at any time — there's no fixed deadline. When you do, include a response letter that explains what you've changed and why. The Reviewing Editor will assess your revision, and may ask reviewers to look at specific points if needed.</p>
+          <p>Unlike traditional journals, eLife does not reject papers after peer review on the basis of reviewer comments alone. If your revised work adequately addresses the key concerns, it will proceed to publication. You're in control of when and whether to revise.</p>
+        </section>
+
+        <section class="guide-section" id="vor">
+          <h2 class="guide-section__heading">Version of Record: figures, proofing, and publication</h2>
+          <p>When you're ready to publish your final version — known as the Version of Record (VOR) — you'll submit high-resolution figures and go through a proofing stage. This is your opportunity to check typesetting, fix any errors, and confirm that all figures, data, and supplementary files are correct before the article is formally published.</p>
+          <p>You'll receive proofs directly from our production team and have a set period to review and return them. Once you approve the proofs, the VOR will be published and assigned a final citation. At this point, your article is fully citable and indexed by major databases.</p>
+        </section>
+
+      </div>
+    </div>
+  </main>
+</BaseLayout>
+
+<style>
+  .page-content { width: 100%; }
+
+  .page-inner {
+    max-width: 1096px;
+    margin: 0 auto;
+    padding: 72px 48px;
+    display: flex;
+    flex-direction: row;
+    gap: 72px;
+    align-items: flex-start;
+  }
+
+  /* ---- Left nav ---- */
+  .guide-nav {
+    flex-shrink: 0;
+    width: 220px;
+    position: sticky;
+    top: 88px;
+  }
+
+  .guide-nav__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    border-left: 2px solid #e2e8f0;
+  }
+
+  .guide-nav__link {
+    display: block;
+    padding: 8px 16px;
+    font-size: 14px;
+    font-weight: var(--weight-regular);
+    line-height: 20px;
+    color: #4a5568;
+    text-decoration: none;
+    transition: color 0.15s, border-color 0.15s;
+    border-left: 2px solid transparent;
+    margin-left: -2px;
+  }
+
+  .guide-nav__link:hover {
+    color: var(--color-elife-blue-dark);
+    border-left-color: var(--color-elife-blue-dark);
+  }
+
+  .guide-nav__link.active {
+    color: var(--color-elife-blue-dark);
+    font-weight: var(--weight-semibold);
+    border-left-color: var(--color-elife-blue-dark);
+  }
+
+  /* ---- Body ---- */
+  .guide-body {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .guide-section {
+    padding: 56px 0;
+    border-bottom: 1px solid #e2e8f0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .guide-section:first-child {
+    padding-top: 0;
+  }
+
+  .guide-section:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  .guide-section__heading {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+    color: #212121;
+  }
+
+  .guide-section p {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 28px;
+    color: #212121;
+  }
+
+  .guide-section a {
+    color: #0b70b9;
+    text-decoration: underline;
+  }
+</style>
+
+<script>
+  // Highlight active nav link based on scroll position
+  const sections = document.querySelectorAll('.guide-section');
+  const navLinks = document.querySelectorAll('.guide-nav__link');
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          navLinks.forEach((link) => link.classList.remove('active'));
+          const active = document.querySelector(`.guide-nav__link[href="#${entry.target.id}"]`);
+          if (active) active.classList.add('active');
+        }
+      });
+    },
+    { rootMargin: '-10% 0px -80% 0px' }
+  );
+
+  sections.forEach((s) => observer.observe(s));
+</script>

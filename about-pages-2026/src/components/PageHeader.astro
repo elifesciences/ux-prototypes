@@ -1,0 +1,122 @@
+---
+interface Props {
+  title: string;
+  intro?: string;
+  breadcrumbParent?: string;
+  breadcrumbParentHref?: string;
+}
+const {
+  title,
+  intro,
+  breadcrumbParent = "About",
+  breadcrumbParentHref = "/about",
+} = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+
+<header class="page-header">
+  <div class="page-header__inner">
+    <nav class="page-header__breadcrumb" aria-label="Breadcrumb">
+      <a href={breadcrumbParentHref} class="breadcrumb__parent">{breadcrumbParent}</a>
+      <span class="breadcrumb__sep" aria-hidden="true"> | </span>
+      <span class="breadcrumb__current">{title}</span>
+    </nav>
+
+    <div class="page-header__title-block">
+      <h1 class="page-header__title">{title}</h1>
+      <div class="page-header__rule" aria-hidden="true"></div>
+    </div>
+
+    {intro && (
+      <div class="page-header__intro-wrap">
+        <p class="page-header__intro">{intro}</p>
+      </div>
+    )}
+  </div>
+</header>
+
+<style>
+  .page-header {
+    width: 100%;
+    padding-top: 48px;
+  }
+
+  .page-header__inner {
+    max-width: 1096px;
+    margin: 0 auto;
+    padding: 0 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+  }
+
+  /* Breadcrumb */
+  .page-header__breadcrumb {
+    display: flex;
+    align-items: center;
+    height: 52px;
+    font-size: 16px;
+    line-height: 52px;
+    font-weight: var(--weight-regular);
+  }
+
+  .breadcrumb__parent {
+    color: var(--color-black);
+    text-decoration: none;
+  }
+
+  .breadcrumb__parent:hover {
+    text-decoration: underline;
+  }
+
+  .breadcrumb__sep {
+    color: var(--color-black);
+  }
+
+  .breadcrumb__current {
+    color: #707070;
+  }
+
+  /* Title + rule */
+  .page-header__title-block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 36px;
+    width: 100%;
+  }
+
+  .page-header__title {
+    font-size: 36px;
+    font-weight: var(--weight-semibold);
+    line-height: 52px;
+    color: var(--color-elife-blue-dark);
+    text-align: center;
+    white-space: nowrap;
+  }
+
+  .page-header__rule {
+    width: 120px;
+    height: 4px;
+    background: var(--color-elife-blue);
+    border-radius: 10px;
+  }
+
+  /* Intro */
+  .page-header__intro-wrap {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 72px;
+  }
+
+  .page-header__intro {
+    font-size: 16px;
+    font-weight: var(--weight-regular);
+    line-height: 28px;
+    color: var(--color-black);
+    text-align: center;
+    width: 100%;
+  }
+</style>

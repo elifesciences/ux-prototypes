@@ -1,0 +1,39 @@
+---
+import Nav from '../components/Nav.astro';
+interface Props {
+  title?: string;
+  navVariant?: 'white' | 'blue';
+}
+const { title = 'eLife', navVariant = 'white' } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>{title} — eLife</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600&family=Noto+Serif:wght@400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href={`${base}/styles/tokens.css`} />
+</head>
+<body>
+  <Nav variant={navVariant} />
+  <slot />
+  <div class="footer-placeholder">
+    <img src="/assets/footer.png" alt="" aria-hidden="true" class="footer-placeholder__img" />
+  </div>
+</body>
+
+<style>
+  .footer-placeholder {
+    margin-top: 200px;
+  }
+  .footer-placeholder__img {
+    display: block;
+    width: 100%;
+  }
+</style>
+</html>

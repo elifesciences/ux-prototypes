@@ -1,0 +1,108 @@
+/* =============================================================
+   eLife Journal — Design Tokens
+   Derived from Figma: About page updates 2026
+   Do not copy values from Pathways style guide.
+   ============================================================= */
+
+/* --- Google Fonts --- */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600&family=Noto+Serif:wght@400&display=swap');
+
+:root {
+  /* --- Colour: Brand --- */
+  --color-elife-blue-dark:   #083d87;
+  --color-elife-blue:        #087acc;
+  --color-elife-blue-tint:   rgba(41, 148, 210, 0.10);
+  --color-elife-green:       #6ebf23;
+  --color-elife-green-dark:  #336a2d;
+  --color-elife-pink:        #d71d62;
+  --color-elife-pink-dark:   #861450;
+  --color-elife-orange:      #f29524;
+  --color-elife-orange-dark: #f25720;
+  --color-elife-teal:        #42aea4;
+  --color-elife-teal-dark:   #207b74;
+
+  /* --- Colour: Background --- */
+  --color-bg-light-blue:     #edf5fa;
+  --color-bg-white:          #ffffff;
+  --color-bg-surface:        #f8fafc;
+  --color-bg-surface-alt:    #f2f8fc;
+  --color-btn-secondary:     #ecf0f4;
+
+  /* --- Colour: Core --- */
+  --color-black:             #212121;
+  --color-grey-text:         #666666;
+  --color-grey-mid:          #757575;
+  --color-grey-divider:      #e0e0e0;
+  --color-grey-label-bg:     #edeff4;
+  --color-border:            #e2e6ea;
+  --color-link-blue:         #006ab7;
+
+  /* --- Typography: Families --- */
+  --font-sans:   'Noto Sans', system-ui, sans-serif;
+  --font-serif:  'Noto Serif', Georgia, serif;
+
+  /* --- Typography: Weights --- */
+  --weight-regular:   400;
+  --weight-semibold:  600;
+  --weight-bold:      700;
+
+  /* --- Typography: Scale --- */
+  --text-xs:    12px;
+  --text-sm:    14px;
+  --text-base:  16px;
+  --text-lg:    18px;
+  --text-xl:    20px;
+  --text-2xl:   28px; /* card heading */
+  --text-hero:  60px;
+
+  /* --- Line Heights --- */
+  --leading-tight:   1.3;
+  --leading-normal:  24px;
+  --leading-card:    28px;
+  --leading-hero:    78px;
+
+  /* --- Spacing --- */
+  --space-1:    6px;
+  --space-2:    12px;
+  --space-3:    18px;
+  --space-4:    24px;
+  --space-5:    36px;
+  --space-6:    48px;
+  --space-7:    60px;
+  --space-8:    72px;
+  --space-9:    96px;
+
+  /* --- Layout --- */
+  --max-content: 1296px;
+  --page-side-pad: 48px;
+
+  /* --- Border Radius --- */
+  --radius-sm:  3px;
+  --radius-md:  6px;
+  --radius-lg:  8px;
+  --radius-card: 10px;
+}
+
+/* --- Reset / Base --- */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  font-weight: var(--weight-regular);
+  color: var(--color-black);
+  background: var(--color-bg-white);
+  line-height: var(--leading-normal);
+}
+
+img { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+
+/* --- Font smoothing: buttons and interactive elements --- */
+button,
+a[class*="btn"],
+[class*="btn-"],
+.nav__cta {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

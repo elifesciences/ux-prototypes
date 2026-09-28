@@ -1,0 +1,334 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHeader from '../../components/PageHeader.astro';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+
+<BaseLayout title="The eLife Model">
+  <PageHeader
+    title="The eLife Model"
+    intro="[This intro and content should be a bit shorter. If we have the author guide page we could provide a shorter version here, with links to more details for what authors in particular need to know via the author guide (a new short version). Maybe a simple text link to the video lower down would help too.]"
+  />
+
+  <main class="page-content">
+    <div class="page-inner">
+
+      <!-- How it works -->
+      <section class="process-section">
+        <h2 class="process-section__heading">How it works</h2>
+        <div class="process-body">
+          <p class="process-intro">Our peer review and publishing process has 5 main steps:</p>
+          <ol class="steps" aria-label="The eLife publishing process">
+
+            <!-- Step 1: Submission -->
+            <li class="step">
+              <div class="step__pill step__pill--green" aria-hidden="true">
+                <div class="step__pill-inner step__pill-inner--green">1</div>
+              </div>
+              <div class="step__content">
+                <h3 class="step__title">Submission</h3>
+                <div class="step__body">
+                  <p>Authors may submit to eLife directly (with or without their work published as a preprint), or transfer a preprint from <a href="https://www.biorxiv.org/" class="step__link">bioRxiv</a> or <a href="https://www.medrxiv.org/" class="step__link">medRxiv</a>. Full details of the submission process are available in the <a href={`${base}/author-guide`} class="step__link">eLife author guide</a>.</p>
+                </div>
+              </div>
+            </li>
+
+            <!-- Step 2: Peer review -->
+            <li class="step">
+              <div class="step__pill step__pill--pink" aria-hidden="true">
+                <div class="step__pill-inner step__pill-inner--pink">2</div>
+              </div>
+              <div class="step__content">
+                <h3 class="step__title">Peer review</h3>
+                <div class="step__body">
+                  <p>eLife editors — who are all active researchers — discuss new submissions and decide which will be peer reviewed. The criteria used by the editors are discussed in "<a href="https://elifesciences.org/articles/100571" class="step__link">How and why eLife selects papers for peer review</a>".</p>
+                  <p>Each peer reviewer is asked to write a public review of the article, and to recommend ways in which the authors could improve it. The editor and the peer reviewers also write an eLife assessment that summarises the significance of the findings and the strength of evidence.</p>
+                  <p>Our publication fee is $2,500 and is payable at this stage (although <a href="https://elife-rp.msubmit.net/html/elife-rp_author_instructions.html#fees" class="step__link">the fee is waived for anyone who cannot afford to pay</a>).</p>
+                </div>
+              </div>
+            </li>
+
+            <!-- Step 3: Reviewed Preprint -->
+            <li class="step">
+              <div class="step__pill step__pill--orange" aria-hidden="true">
+                <div class="step__pill-inner step__pill-inner--orange">3</div>
+              </div>
+              <div class="step__content">
+                <h3 class="step__title">Reviewed Preprint</h3>
+                <div class="step__body">
+                  <p>A Reviewed Preprint is published, which includes the preprint itself, the eLife assessment, public reviews that describe the strengths and weaknesses of the article, and a response from the authors (if available).</p>
+                  <p>By making the views of expert editors and reviewers an integral part of the published paper, we hope to improve the way that scientific research is assessed and evaluated.</p>
+                  <p>Reviewed Preprints can be cited by their DOI and/or their eLife citation.</p>
+                </div>
+              </div>
+            </li>
+
+            <!-- Step 4: Revised version -->
+            <li class="step">
+              <div class="step__pill step__pill--teal" aria-hidden="true">
+                <div class="step__pill-inner step__pill-inner--teal">4</div>
+              </div>
+              <div class="step__content">
+                <h3 class="step__title">Revised version</h3>
+                <div class="step__body">
+                  <p>Authors are free to submit a revised version of their article when they are ready, and the editor and the peer reviewers will update the eLife assessment and the public reviews as necessary.</p>
+                  <p>Version two of the Reviewed Preprint will include the revised preprint, an eLife assessment and public reviews (updated as appropriate), and a response from the authors.</p>
+                </div>
+              </div>
+            </li>
+
+            <!-- Step 5: Version of Record -->
+            <li class="step">
+              <div class="step__pill step__pill--blue" aria-hidden="true">
+                <div class="step__pill-inner step__pill-inner--blue">5</div>
+              </div>
+              <div class="step__content">
+                <h3 class="step__title">Version of Record</h3>
+                <div class="step__body">
+                  <p>At any point following peer review, the authors can choose to publish their article as a regular journal article (the Version of Record) to mark the end of the review and publication process.</p>
+                </div>
+              </div>
+            </li>
+
+          </ol>
+        </div>
+      </section>
+
+      <!-- Video placeholder -->
+      <div class="video-wrap">
+        <div class="video-placeholder" aria-label="Video placeholder">
+          <p class="video-placeholder__label">Video</p>
+        </div>
+      </div>
+
+      <!-- Bottom cards -->
+      <div class="bottom-cards">
+        <div class="bottom-card">
+          <div class="bottom-card__text">
+            <h2 class="bottom-card__heading">Why publish with eLife?</h2>
+            <p class="bottom-card__body">Hear from some of the thousands of researchers around the world that chose to publish their work with eLife.</p>
+          </div>
+          <a href={`${base}/about/why-publish-with-elife`} class="btn-solid">Why researchers choose eLife</a>
+        </div>
+        <div class="bottom-card">
+          <div class="bottom-card__text">
+            <h2 class="bottom-card__heading">Author guidelines</h2>
+            <p class="bottom-card__body">For more details on how our process works, what you need to submit, and what to expect throughout.</p>
+          </div>
+          <a href={`${base}/author-guide`} class="btn-solid">Read our author guide</a>
+        </div>
+      </div>
+
+    </div>
+  </main>
+</BaseLayout>
+
+<style>
+  .page-content { width: 100%; }
+
+  .page-inner {
+    max-width: 1096px;
+    margin: 0 auto;
+    padding: 0 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 120px;
+    padding-bottom: 120px;
+  }
+
+  /* ---- Process section ---- */
+  .process-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+  }
+
+  .process-section__heading {
+    font-size: 20px;
+    font-weight: var(--weight-semibold);
+    line-height: 24px;
+    color: var(--color-elife-blue-dark);
+    text-align: center;
+    padding: 48px 0;
+  }
+
+  .process-body {
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+    padding: 0 72px;
+    width: 100%;
+  }
+
+  .process-intro {
+    font-size: 18px;
+    font-weight: var(--weight-regular);
+    line-height: 28px;
+    color: var(--color-black);
+  }
+
+  /* ---- Steps list ---- */
+  .steps {
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+    list-style: none;
+  }
+
+  .step {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+  }
+
+  /* Number pill */
+  .step__pill {
+    flex-shrink: 0;
+    width: 36px;
+    border-radius: 30px;
+    align-self: stretch;
+    display: flex;
+    align-items: flex-start;
+  }
+
+  .step__pill-inner {
+    width: 36px;
+    height: 36px;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    font-weight: 700;
+    color: #fff;
+    flex-shrink: 0;
+  }
+
+  .step__pill--green  { background: var(--color-elife-green); }
+  .step__pill--pink   { background: var(--color-elife-pink); }
+  .step__pill--orange { background: var(--color-elife-orange); }
+  .step__pill--teal   { background: var(--color-elife-teal); }
+  .step__pill--blue   { background: #2994d2; }
+
+  .step__pill-inner--green  { background: var(--color-elife-green-dark); }
+  .step__pill-inner--pink   { background: var(--color-elife-pink-dark); }
+  .step__pill-inner--orange { background: var(--color-elife-orange-dark); }
+  .step__pill-inner--teal   { background: var(--color-elife-teal-dark); }
+  .step__pill-inner--blue   { background: var(--color-elife-blue-dark); }
+
+  /* Step content */
+  .step__content {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding-top: 5px;
+    padding-bottom: 6px;
+    flex: 1;
+    min-width: 0;
+  }
+
+  .step__title {
+    font-size: 18px;
+    font-weight: var(--weight-semibold);
+    line-height: 26px;
+    color: var(--color-black);
+  }
+
+  .step__body {
+    font-size: 16px;
+    font-weight: var(--weight-regular);
+    line-height: 26px;
+    color: var(--color-black);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .step__link {
+    color: var(--color-link-blue);
+    text-decoration: underline;
+  }
+
+  /* ---- Bottom cards ---- */
+  .bottom-cards {
+    padding: 0 72px;
+    display: flex;
+    gap: 48px;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  .bottom-card {
+    flex: 1;
+    background: #f8fafc;
+    border-radius: 10px;
+    padding: 45px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+    align-items: flex-start;
+  }
+
+  .bottom-card__text {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .bottom-card__heading {
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+    color: var(--color-elife-blue-dark);
+  }
+
+  .bottom-card__body {
+    font-size: 16px;
+    font-weight: var(--weight-regular);
+    line-height: 26px;
+    color: var(--color-elife-blue-dark);
+  }
+
+  /* ---- Video placeholder ---- */
+  .video-wrap {
+    padding: 0 72px;
+    width: 100%;
+  }
+
+  .video-placeholder {
+    width: 100%;
+    background: #2c2c2c;
+    border-radius: var(--radius-card);
+    aspect-ratio: 16 / 9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .video-placeholder__label {
+    font-size: 26px;
+    font-weight: 700;
+    color: #ff8c8c;
+  }
+
+  /* ---- Button ---- */
+  .btn-solid {
+    display: inline-flex;
+    align-items: center;
+    align-self: flex-start;
+    background: var(--color-elife-blue-dark);
+    color: #fff;
+    font-size: 16px;
+    font-weight: var(--weight-semibold);
+    line-height: 24px;
+    padding: 12px 20px;
+    border-radius: var(--radius-card);
+    white-space: nowrap;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  .btn-solid:hover {
+    opacity: 0.9;
+  }
+</style>

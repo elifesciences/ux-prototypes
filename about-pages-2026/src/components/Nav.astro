@@ -1,0 +1,105 @@
+---
+// Nav.astro — eLife journal main navigation
+// variant: 'white' (default, all non-home pages) | 'blue' (homepage, matches hero bg)
+interface Props {
+  variant?: 'white' | 'blue';
+}
+const { variant = 'white' } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+
+<nav class:list={['nav', variant === 'blue' ? 'nav--blue' : '']}>
+  <div class="nav__inner">
+    <div class="nav__main">
+      <a href={base || '/'} class="nav__logo" aria-label="eLife home">
+        <img src="/assets/elife-logo-sm.png" alt="eLife" width="108" height="37" class="nav__logo-img" />
+      </a>
+      <ul class="nav__links" role="list">
+        <li><a href={base || '/'} class="nav__link">Home</a></li>
+        <li><span class="nav__link nav__link--inactive">Browse</span></li>
+        <li><span class="nav__link nav__link--inactive">Magazine</span></li>
+        <li><span class="nav__link nav__link--inactive">Community</span></li>
+        <li><a href={`${base}/about`} class="nav__link">About</a></li>
+      </ul>
+    </div>
+    <div class="nav__secondary">
+      <span class="nav__util">Search</span>
+      <span class="nav__util">Alerts</span>
+      <a href={`${base}/publish-with-elife`} class="nav__cta">Publish with eLife</a>
+    </div>
+  </div>
+</nav>
+
+<style>
+  .nav {
+    background: var(--color-bg-white);
+  }
+  .nav--blue {
+    background: var(--color-bg-light-blue);
+  }
+  .nav__inner {
+    max-width: var(--max-content);
+    margin: 0 auto;
+    padding: var(--space-6) var(--page-side-pad) var(--space-4);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-4);
+  }
+  .nav__main {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+  }
+  .nav__logo {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+  }
+  .nav__logo-img {
+    width: 108px;
+    height: 37px;
+  }
+  .nav__links {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    list-style: none;
+    padding-left: var(--space-4);
+    border-left: 1px solid var(--color-grey-divider);
+  }
+  .nav__link {
+    font-size: var(--text-sm);
+    font-weight: var(--weight-semibold);
+    color: var(--color-black);
+    white-space: nowrap;
+    cursor: pointer;
+  }
+  .nav__link--inactive {
+    opacity: 0.45;
+    cursor: default;
+  }
+  .nav__secondary {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+  }
+  .nav__util {
+    font-size: var(--text-sm);
+    font-weight: var(--weight-semibold);
+    color: var(--color-black);
+    cursor: pointer;
+  }
+  .nav__cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2px 12px;
+    background: var(--color-elife-blue-dark);
+    color: #fff;
+    font-size: 14px;
+    font-weight: var(--weight-semibold);
+    border-radius: 4px;
+    white-space: nowrap;
+  }
+</style>

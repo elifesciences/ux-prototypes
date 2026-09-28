@@ -1,0 +1,211 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+
+<BaseLayout title="Publishing with eLife">
+
+  <!-- Page Header -->
+  <div class="page-header">
+    <h1 class="page-title">Publishing with eLife</h1>
+    <div class="page-title-accent"></div>
+  </div>
+
+  <!-- Main content -->
+  <div class="publish-content">
+    <div class="publish-inner">
+
+      <!-- Two primary cards -->
+      <div class="cards-primary">
+
+        <!-- Submit your research (filled card) -->
+        <div class="card card--filled">
+          <div class="card__body">
+            <h2 class="card__heading">Submit your research</h2>
+            <div class="card__text">
+              <p>Start a new submission, publish a revised version, or check status of an existing submission.</p>
+              <p>We welcome new submissions in all areas of the life sciences and medicine, and ask that all submissions sent for peer review are also posted as a preprint.</p>
+            </div>
+          </div>
+          <a href="#" class="btn-arrow btn-arrow--dark">
+            <span>Go to eLife's submission system</span>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+              <path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11H4Z" fill="currentColor"/>
+            </svg>
+          </a>
+        </div>
+
+        <!-- How it works (bordered card) -->
+        <div class="card card--bordered">
+          <div class="card__body">
+            <h2 class="card__heading">How it works</h2>
+            <div class="card__text">
+              <p>Publishing with eLife is different. We do not reject or accept papers based on peer review.</p>
+              <p>Instead, every paper we send for review is published as a Reviewed Preprint and receives an assessment from eLife's editors.</p>
+            </div>
+          </div>
+          <a href={`${base}/about/peer-review`} class="btn-arrow btn-arrow--light">
+            <span>More about The eLife Model</span>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+              <path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11H4Z" fill="currentColor"/>
+            </svg>
+          </a>
+        </div>
+
+      </div>
+
+      <!-- 4-column link cards -->
+      <div class="cards-secondary">
+        <a href={`${base}/about/why-publish-with-elife`} class="link-card">
+          <p class="link-card__title">Why publish with eLife?</p>
+          <p class="link-card__desc">Hear why researchers around the world choose to publish their research with eLife.</p>
+        </a>
+        <a href={`${base}/author-guide`} class="link-card">
+          <p class="link-card__title">Read the Author guide</p>
+          <p class="link-card__desc">Full details of what's required and what to expect when publishing with eLife.</p>
+        </a>
+        <a href="#" class="link-card">
+          <p class="link-card__title">Eligibility checker</p>
+          <p class="link-card__desc">Check if your institution has an agreement with eLife that covers your publishing fee.</p>
+        </a>
+        <a href="#" class="link-card">
+          <p class="link-card__title">Legacy submissions</p>
+          <p class="link-card__desc">To submit Feature Articles or Scientific Correspondence, use our legacy system.</p>
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+</BaseLayout>
+
+<style>
+  /* ---- Page header ---- */
+  .page-header {
+    padding: 80px var(--page-side-pad) 60px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 36px;
+  }
+  .page-title {
+    font-size: 36px;
+    font-weight: var(--weight-semibold);
+    line-height: 52px;
+    color: var(--color-elife-blue-dark);
+  }
+  .page-title-accent {
+    width: 120px;
+    height: 4px;
+    background: #2994d2;
+    border-radius: 10px;
+  }
+
+  /* ---- Publish content wrapper ---- */
+  .publish-content {
+    padding-bottom: 100px;
+  }
+  .publish-inner {
+    max-width: var(--max-content);
+    margin: 0 auto;
+    padding: 0 var(--page-side-pad);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+  }
+
+  /* ---- Primary cards (2-col) ---- */
+  .cards-primary {
+    display: flex;
+    gap: var(--space-6);
+    align-items: stretch;
+  }
+  .card {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 42px;
+    padding: 48px 60px 40px;
+    border-radius: var(--radius-card);
+  }
+  .card--filled {
+    background: var(--color-bg-surface-alt);
+  }
+  .card--bordered {
+    border: 1px solid var(--color-border);
+  }
+  .card__body {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+  }
+  .card__heading {
+    font-size: 22px;
+    font-weight: var(--weight-semibold);
+    line-height: 32px;
+    color: var(--color-elife-blue-dark);
+  }
+  .card__text {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    font-size: var(--text-base);
+    font-weight: var(--weight-regular);
+    line-height: 26px;
+    color: var(--color-black);
+  }
+
+  /* ---- Arrow buttons ---- */
+  .btn-arrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 16px 14px 24px;
+    border-radius: var(--radius-card);
+    font-size: var(--text-base);
+    font-weight: var(--weight-semibold);
+    line-height: 24px;
+    align-self: flex-start;
+  }
+  .btn-arrow--dark {
+    background: var(--color-elife-blue-dark);
+    color: #fff;
+  }
+  .btn-arrow--light {
+    background: var(--color-btn-secondary);
+    color: var(--color-elife-blue-dark);
+  }
+
+  /* ---- Secondary 4-col cards ---- */
+  .cards-secondary {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-4);
+  }
+  .link-card {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 24px 30px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    cursor: pointer;
+    transition: border-color 0.15s;
+  }
+  .link-card:hover {
+    border-color: var(--color-elife-blue);
+  }
+  .link-card__title {
+    font-size: var(--text-base);
+    font-weight: var(--weight-semibold);
+    line-height: 28px;
+    color: var(--color-elife-blue-dark);
+  }
+  .link-card__desc {
+    font-size: var(--text-sm);
+    font-weight: var(--weight-regular);
+    line-height: 22px;
+    color: var(--color-black);
+  }
+</style>
