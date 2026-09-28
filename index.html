@@ -4,36 +4,102 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
-  <title>eLife UX Prototypes</title>
-  <link rel="stylesheet" href="index.css" />
+  <title>eLife — UX Prototypes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500&family=Noto+Sans:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: #f7f8fa;
+      color: #2f2f2f;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 40px 48px;
+    }
+
+    .nav-logo img {
+      display: block;
+      height: 34px;
+      width: auto;
+    }
+
+    .nav-title {
+      font-family: 'Noto Sans', sans-serif;
+      font-weight: 600;
+      font-size: 24px;
+      line-height: 32px;
+      color: #2f2f2f;
+    }
+
+    .cards {
+      max-width: 856px;
+      margin: 48px auto 100px;
+      padding: 0 48px;
+      display: flex;
+      flex-direction: column;
+      gap: 48px;
+    }
+
+    .card {
+      display: block;
+      background: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+      padding: 60px;
+      text-decoration: none;
+      color: inherit;
+      transition: box-shadow 0.2s ease, transform 0.2s ease;
+    }
+    .card:hover {
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+      transform: translateY(-2px);
+    }
+
+    .card-title {
+      font-family: 'Noto Sans', sans-serif;
+      font-weight: 600;
+      font-size: 20px;
+      line-height: 28px;
+      color: #0b5084;
+      margin-bottom: 8px;
+    }
+
+    .card-description {
+      font-size: 16px;
+      line-height: 26px;
+      color: #2f2f2f;
+      font-weight: 400;
+    }
+  </style>
 </head>
 <body>
-  <header class="site-header">
-    <div class="site-header__inner">
-      <svg class="site-header__logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 40" aria-label="eLife">
-        <text x="0" y="30" font-family="sans-serif" font-size="28" font-weight="700" fill="#0B5084">eLife</text>
-      </svg>
-      <span class="site-header__label">UX Prototypes</span>
-    </div>
-  </header>
 
-  <main class="main">
-    <div class="main__inner">
-      <h1 class="page-title">Prototypes</h1>
-      <p class="page-subtitle">Work-in-progress design prototypes for eLife. Not for public distribution.</p>
+  <nav class="nav">
+    <a class="nav-logo" href="#" aria-label="eLife">
+      <img src="elife-logo-sm.png" alt="eLife" />
+    </a>
+    <span class="nav-title">UX prototypes</span>
+  </nav>
 
-      <ul class="prototype-list">
-        <li class="prototype-card">
-          <div class="prototype-card__meta">
-            <span class="prototype-card__date">2026</span>
-          </div>
-          <h2 class="prototype-card__title">
-            <a href="about-pages-2026/" class="prototype-card__link">About pages redesign</a>
-          </h2>
-          <p class="prototype-card__description">Redesigned About, Peer Review, Why Publish with eLife, Author Guide, and Publishing pages.</p>
-        </li>
-      </ul>
-    </div>
+  <main class="cards">
+
+    <a class="card" href="about-pages-2026/">
+      <p class="card-title">1. About pages redesign</p>
+      <p class="card-description">Redesigned About, Peer Review, Why Publish with eLife, Author Guide, and Publishing pages for the eLife journal site.</p>
+    </a>
+
   </main>
+
 </body>
 </html>
