@@ -5,7 +5,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
 <BaseLayout title="Home" navVariant="blue">
   <!-- Hero Banner -->
-  <section class="hero">
+  <section class="hero" style={`background-image: url('${base}/assets/hero-illustration.svg')`}>
     <div class="hero__inner">
       <div class="hero__content">
         <h1 class="hero__heading">
@@ -60,7 +60,6 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   /* ---- Hero ---- */
   .hero {
     background-color: var(--color-bg-light-blue);
-    background-image: url('/assets/hero-illustration.svg');
     background-size: 515px auto;
     background-position: 90% 100%;
     background-repeat: no-repeat;
