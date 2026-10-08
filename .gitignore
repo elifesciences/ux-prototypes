@@ -20,3 +20,12 @@ Thumbs.db
 # Editor
 .vscode/
 .idea/
+
+# Local working files — not part of the deployed prototypes
+CLAUDE.md
+.claude/
+.impeccable/
+_style-guide/
+_assets/
+elife-publishing-ux-recommendations.md
+publisher-audit.html
