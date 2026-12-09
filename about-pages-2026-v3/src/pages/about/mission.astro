@@ -1,0 +1,82 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Icon from '@ds/components/current/Icon.jsx';
+import PageHero from '@ds/components/current/PageHero.jsx';
+import ProseSection from '@ds/components/current/ProseSection.jsx';
+import QuoteBlock from '@ds/components/current/QuoteBlock.jsx';
+import CtaBanner from '@ds/components/current/CtaBanner.jsx';
+// Figma 364:4785 (/about/mission). Placeholder copy in [brackets] is Chris's.
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+<BaseLayout title="Changing scientific publishing">
+  <PageHero
+    variant="narrow"
+    parent={{ label: 'About eLife', href: '/about' }}
+    title="Changing scientific publishing"
+    intro="Reliance on journal name and impact factor as proof of the quality and rigour of research has led to a system built for profit over the needs of researchers. At eLife, we’re making research assessment better for scientists, and better for science."
+  />
+
+  <section class="mission-section">
+    <ProseSection title="A commitment to making science better">
+      <p>At eLife, we believe that the value of published research is demonstrated by the quality of the science, not the name of the journal that publishes it. Rejecting research to maintain exclusivity and prestige has created a system that is harmful for researchers and bad for science.</p>
+      <p>That’s why we publish every paper we send for peer review, and provide an assessment by editors of the significance of the findings and the strength of evidence reported in the research. This changes the role of publishers from “gatekeepers” focussed on profit and prestige, to “curators” with a responsibility to evaluate research fairly and consistently.</p>
+      <p>This benefits not only our readers, but provides our authors with a better judgement of the qualities of their research than just where they have been published. We call on employers, funders and institutions to follow suit, and judge research by its merits, not metrics.</p>
+    </ProseSection>
+    <QuoteBlock
+      photo={`${base}/assets/1.tim.png`}
+      quote="eLife is proof that publishing can be better for science. For too long, where a paper is published has mattered more than what it actually said, and researchers lose time and control over their work to satisfy greedy publishers. The eLife Model turns that around by giving every paper a fairer judgement of its significance and rigour, so the science can speak for itself."
+      attribution="Tim Behrens – eLife Editor-in-Chief"
+    />
+  </section>
+
+  <section class="mission-section">
+    <ProseSection title="More meaningful assessment">
+      <p>eLife Assessments are included at the top of each paper we publish, and are written by Editors that handled the peer review process, usually in cooperation with the reviewers or after consideration of their evaluation of the research.</p>
+      <p>Each assessment uses a standardized vocabulary to describe the significance of the findings—ranging from landmark to useful—and the strength of the evidence—from exceptional to inadequate. This ensures that any reader can quickly see eLife’s evaluation of the rigor and potential impact of the research, informed by expert peer reviewers.</p>
+      <p>The eLife assessment reflects the consensus (or constructive disagreement) reached by the Senior Editor and Reviewing Editor in consultation with the peer reviewers. Authors also receive private recommendations from reviewers and can decide the revisions they choose to make to improve their research, without fear of rejection.</p>
+      <p><a class="arrow-link" href={`${base}/about/assessments`}>Learn more about eLife Assessments<Icon name="arrow-link" size={17} /></a></p>
+    </ProseSection>
+    <QuoteBlock
+      photo={`${base}/assets/2.erin.png`}
+      quote="If we’re to fulfil the public promise of science – new knowledge to benefit all – we need to share research, including scholarly peer reviews, openly. We need to innovate in ways that prioritize research progress and quality of peer review over journal selectivity and prestige. We need to create systems that reward scientists for making choices for the greater good. HHMI enthusiastically supports the eLife model."
+      attribution="Erin O’Shea – President, Howard Hughes Medical Institute"
+    />
+  </section>
+
+  <section class="mission-section">
+    <ProseSection title="Backed by funders and institutions">
+      <p>[Add something here to do with demonstrating the increased support from funders and institutions that help to build confidence that eLife papers are recognised as proper, high quality research objects etc.]</p>
+      <p>[Maybe we want to link to some of the blog posts and other content we have put out in the past related to this. e.g. The ReAct project drafted a doc with a list of press releases from different institutions that publicly showed support]</p>
+    </ProseSection>
+    <QuoteBlock
+      photo={`${base}/assets/3.kamran.png`}
+      quote="It’s encouraging to see the increased interest and momentum on community-driven open-access models, as well as the increased recognition, adoption and support of the publish-review-curate (PRC) model employed by eLife to bring greater transparency and integrity to scientific publishing. It’s time to disrupt the wider landscape and accelerate towards an open future."
+      attribution="Kamran Naim – CERN and eLife Board of Directors"
+    />
+  </section>
+
+  <section class="mission-cta">
+    <CtaBanner
+      art={false}
+      title="Show your support"
+      text="We’re asking members of the research and open science communities to sign their support for eLife and our mission to reform research assessment. You can add your name to a public list of supporters, or sign up anonymously."
+      action={{ label: 'Be a champion for change', href: '/champion' }}
+    />
+  </section>
+</BaseLayout>
+
+<style>
+  /* Figma spacing snapped: section 60 top / 100→96 bottom; text→quote 80→72; CTA 60 */
+  .mission-section { padding: var(--space-7) var(--space-6) var(--space-9); display: flex; flex-direction: column; gap: var(--space-8); }
+  /* first section after the hero */
+  :global(.ds-page-hero) + .mission-section { padding-top: var(--space-9); }
+  .mission-cta { padding: var(--space-7) var(--space-6); }
+  @media (max-width: 1000px) {
+    .mission-section, .mission-cta { padding-left: var(--space-4); padding-right: var(--space-4); }
+  }
+  /* Text link with arrow, same behaviour as the card and case-study links: underline + arrow nudge on hover */
+  .arrow-link { display: inline-flex; align-items: center; gap: var(--space-1); text-decoration: none; text-underline-offset: 3px; }
+  .arrow-link :global(.ds-icon) { height: 24px; transition: transform .15s; }
+  .arrow-link:hover { text-decoration: underline; text-decoration-thickness: 1px; }
+  .arrow-link:hover :global(.ds-icon) { transform: translateX(3px); }
+</style>

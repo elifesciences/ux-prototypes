@@ -1,0 +1,14 @@
+.ds-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--space-1);
+  border-radius: var(--radius-pill); font-weight: var(--font-weight-semibold);
+  text-decoration: none; white-space: nowrap; transition: background-color .15s;
+}
+.ds-btn--md { padding: var(--size-button-md-pad-y) var(--size-button-md-pad-x); font-size: var(--type-body-size); line-height: var(--type-body-line); }
+.ds-btn--sm { padding: var(--size-button-sm-pad-y) var(--size-button-sm-pad-x); font-size: var(--type-nav-size); line-height: var(--font-line-height-md); }
+.ds-btn--primary { background: var(--color-button-primary-bg); color: var(--color-button-primary-text); }
+.ds-btn--primary:hover { background: var(--color-button-primary-bg-hover); }
+.ds-btn--secondary { background: var(--color-button-secondary-bg); color: var(--color-button-secondary-text); }
+.ds-btn--secondary:hover { background: var(--color-button-secondary-bg-hover); }
+.ds-btn--block { display: flex; width: 100%; }
+@media (max-width: 400px) { .ds-btn { white-space: normal; text-align: center; } }
+.ds-btn--lg { padding: var(--size-button-lg-pad-y) var(--size-button-lg-pad-x); font-size: var(--type-body-size); line-height: var(--type-body-line); }

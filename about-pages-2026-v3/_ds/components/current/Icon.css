@@ -1,0 +1,5 @@
+.ds-icon {
+  display: inline-block; flex-shrink: 0; background-color: currentColor;
+  -webkit-mask: var(--ds-icon) center / contain no-repeat;
+          mask: var(--ds-icon) center / contain no-repeat;
+}

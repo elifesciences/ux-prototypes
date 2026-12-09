@@ -1,0 +1,267 @@
+{
+  "color": {
+    "brand": {
+      "blue-dark": {
+        "$value": "#083d87",
+        "$type": "color"
+      },
+      "blue-darker": {
+        "$value": "#03367e",
+        "$type": "color"
+      },
+      "blue-darkest": {
+        "$value": "#002a65",
+        "$type": "color"
+      },
+      "blue-light": {
+        "$value": "#2994d2",
+        "$type": "color"
+      },
+      "green": {
+        "$value": "#6ebf23",
+        "$type": "color"
+      },
+      "green-dark": {
+        "$value": "#336a2d",
+        "$type": "color"
+      },
+      "pink": {
+        "$value": "#d71d62",
+        "$type": "color"
+      },
+      "pink-dark": {
+        "$value": "#861450",
+        "$type": "color"
+      },
+      "orange": {
+        "$value": "#f29524",
+        "$type": "color"
+      },
+      "orange-dark": {
+        "$value": "#f25720",
+        "$type": "color"
+      },
+      "orange-text": {
+        "$value": "#b83506",
+        "$type": "color"
+      },
+      "teal": {
+        "$value": "#42aea4",
+        "$type": "color"
+      },
+      "teal-dark": {
+        "$value": "#207b74",
+        "$type": "color"
+      },
+      "teal-text": {
+        "$value": "#0d645e",
+        "$type": "color"
+      }
+    },
+    "accent": {
+      "$description": "Accent blue: subject labels, links, eyebrows.",
+      "blue": {
+        "$value": "#006ab7",
+        "$type": "color"
+      }
+    },
+    "neutral": {
+      "$description": "Single neutral ramp (cool greys) plus black and white.",
+      "white": {
+        "$value": "#ffffff",
+        "$type": "color"
+      },
+      "grey-50": {
+        "$value": "#f5f8fc",
+        "$type": "color"
+      },
+      "grey-100": {
+        "$value": "#edeff4",
+        "$type": "color"
+      },
+      "grey-200": {
+        "$value": "#e6ecf5",
+        "$type": "color"
+      },
+      "grey-300": {
+        "$value": "#dde4eb",
+        "$type": "color"
+      },
+      "grey-700": {
+        "$value": "#707070",
+        "$type": "color"
+      },
+      "black": {
+        "$value": "#212121",
+        "$type": "color"
+      }
+    }
+  },
+  "font": {
+    "family": {
+      "sans": {
+        "$value": "'Noto Sans', system-ui, sans-serif",
+        "$type": "fontFamily"
+      },
+      "serif": {
+        "$value": "'Noto Serif', Georgia, serif",
+        "$type": "fontFamily"
+      }
+    },
+    "weight": {
+      "regular": {
+        "$value": 400,
+        "$type": "fontWeight"
+      },
+      "semibold": {
+        "$value": 600,
+        "$type": "fontWeight"
+      },
+      "bold": {
+        "$value": 700,
+        "$type": "fontWeight"
+      },
+      "medium": {
+        "$value": 500,
+        "$type": "fontWeight"
+      }
+    },
+    "line-height": {
+      "$description": "Unitless ratios (Figma: 120% / 150% / 175%).",
+      "sm": {
+        "$value": 1.2,
+        "$type": "number"
+      },
+      "md": {
+        "$value": 1.5,
+        "$type": "number"
+      },
+      "lg": {
+        "$value": 1.75,
+        "$type": "number"
+      }
+    }
+  },
+  "space": {
+    "$description": "6px steps up to 60, then multiples of 24. Off-scale design values go to the NEAREST step (ties round up).",
+    "1": {
+      "$value": "6px",
+      "$type": "dimension"
+    },
+    "2": {
+      "$value": "12px",
+      "$type": "dimension"
+    },
+    "3": {
+      "$value": "18px",
+      "$type": "dimension"
+    },
+    "4": {
+      "$value": "24px",
+      "$type": "dimension"
+    },
+    "5": {
+      "$value": "36px",
+      "$type": "dimension"
+    },
+    "6": {
+      "$value": "48px",
+      "$type": "dimension"
+    },
+    "7": {
+      "$value": "60px",
+      "$type": "dimension"
+    },
+    "8": {
+      "$value": "72px",
+      "$type": "dimension"
+    },
+    "9": {
+      "$value": "96px",
+      "$type": "dimension"
+    },
+    "10": {
+      "$value": "120px",
+      "$type": "dimension"
+    },
+    "11": {
+      "$value": "144px",
+      "$type": "dimension"
+    },
+    "12": {
+      "$value": "168px",
+      "$type": "dimension"
+    },
+    "13": {
+      "$value": "192px",
+      "$type": "dimension"
+    },
+    "14": {
+      "$value": "240px",
+      "$type": "dimension",
+      "$description": "Page hero bottom padding."
+    }
+  },
+  "radius": {
+    "sm": {
+      "$value": "3px",
+      "$type": "dimension"
+    },
+    "md": {
+      "$value": "6px",
+      "$type": "dimension"
+    },
+    "lg": {
+      "$value": "8px",
+      "$type": "dimension"
+    },
+    "card": {
+      "$value": "10px",
+      "$type": "dimension"
+    },
+    "xl": {
+      "$value": "16px",
+      "$type": "dimension"
+    },
+    "pill": {
+      "$value": "999px",
+      "$type": "dimension"
+    },
+    "2xl": {
+      "$value": "24px",
+      "$type": "dimension"
+    }
+  },
+  "layout": {
+    "content": {
+      "$value": "1200px",
+      "$type": "dimension"
+    },
+    "page": {
+      "$value": "1296px",
+      "$type": "dimension"
+    },
+    "gutter": {
+      "$value": "48px",
+      "$type": "dimension"
+    },
+    "narrow": {
+      "$value": "1116px",
+      "$type": "dimension",
+      "$description": "About/PubPub-width pages"
+    },
+    "text": {
+      "$value": "784px",
+      "$type": "dimension"
+    },
+    "medium": {
+      "$value": "1024px",
+      "$type": "dimension"
+    },
+    "text-wide": {
+      "$value": "996px",
+      "$type": "dimension",
+      "$description": "Wider text column (e.g. Why researchers choose eLife)"
+    }
+  }
+}

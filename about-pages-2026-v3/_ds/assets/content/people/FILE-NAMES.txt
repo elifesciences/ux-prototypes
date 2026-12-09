@@ -1,0 +1,69 @@
+Editor headshots: save each photo here as <file name>.jpg (or .png) and the Editors page picks it up automatically.
+
+## Editor-in-Chief
+timothy-behrens.jpg   ← Timothy Behrens
+
+## Deputy editors
+yamini-dalal.jpg   ← Yamini Dalal
+diane-m-harper.jpg   ← Diane M Harper
+
+## Senior editors
+olujimi-a-ajijola.jpg   ← Olujimi A Ajijola
+amy-h-andreotti.jpg   ← Amy H Andreotti
+sofia-j-araujo.jpg   ← Sofia J Araújo
+matthias-barton.jpg   ← Matthias Barton
+balram-bhargava.jpg   ← Balram Bhargava
+christian-buchel.jpg   ← Christian Büchel
+felix-campelo.jpg   ← Felix Campelo
+albert-cardona.jpg   ← Albert Cardona
+kathryn-cheah.jpg   ← Kathryn Cheah
+lu-chen.jpg   ← Lu Chen
+murim-choi.jpg   ← Murim Choi
+laura-colgin.jpg   ← Laura Colgin
+jonathan-a-cooper.jpg   ← Jonathan A Cooper
+qiang-cui.jpg   ← Qiang Cui
+claude-desplan.jpg   ← Claude Desplan
+volker-dotsch.jpg   ← Volker Dötsch
+eduardo-franco.jpg   ← Eduardo Franco
+michael-j-frank.jpg   ← Michael J Frank
+wendy-s-garrett.jpg   ← Wendy S Garrett
+joshua-i-gold.jpg   ← Joshua I Gold
+christopher-l-h-huang.jpg   ← Christopher L-H Huang
+john-huguenard.jpg   ← John Huguenard
+bavesh-kana.jpg   ← Bavesh Kana
+andrew-j-king.jpg   ← Andrew J King
+caigang-liu.jpg   ← Caigang Liu
+huan-luo.jpg   ← Huan Luo
+merritt-maduke.jpg   ← Merritt Maduke
+tamar-makin.jpg   ← Tamar Makin
+andre-f-marquand.jpg   ← André F Marquand
+adele-l-marston.jpg   ← Adèle L Marston
+alan-moses.jpg   ← Alan Moses
+tony-ng.jpg   ← Tony Ng
+panayiota-poirazi.jpg   ← Panayiota Poirazi
+lynne-marie-postovit.jpg   ← Lynne-Marie Postovit
+sergio-rasmann.jpg   ← Sergio Rasmann
+satyajit-rath.jpg   ← Satyajit Rath
+jonathan-roiser.jpg   ← Jonathan Roiser
+david-ron.jpg   ← David Ron
+joshua-t-schiffer.jpg   ← Joshua T Schiffer
+john-w-schoggins.jpg   ← John W Schoggins
+meredith-c-schuman.jpg   ← Meredith C Schuman
+sonia-q-sen.jpg   ← Sonia Q Sen
+dolores-shoback.jpg   ← Dolores Shoback
+lois-smith.jpg   ← Lois Smith
+dominique-soldati-favre.jpg   ← Dominique Soldati-Favre
+didier-stainier.jpg   ← Didier Stainier
+lori-sussel.jpg   ← Lori Sussel
+kenton-j-swartz.jpg   ← Kenton J Swartz
+michael-taffe.jpg   ← Michael Taffe
+tadatsugu-taniguchi.jpg   ← Tadatsugu Taniguchi
+aleksandra-walczak.jpg   ← Aleksandra Walczak
+kate-wassum.jpg   ← Kate Wassum
+detlef-weigel.jpg   ← Detlef Weigel
+richard-m-white.jpg   ← Richard M White
+ma-li-wong.jpg   ← Ma-Li Wong
+wei-yan.jpg   ← Wei Yan
+
+## Founding Editor-in-Chief
+randy-schekman.jpg   ← Randy Schekman

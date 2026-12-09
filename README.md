@@ -22,6 +22,7 @@ The URL is still publicly accessible if shared directly — this is by design so
 | Folder | Description | URL |
 |--------|-------------|-----|
 | `about-pages-2026/` | Redesigned About, Peer Review, Author Guide, and Publishing pages for the eLife journal site | [/ux-prototypes/about-pages-2026/](https://elifesciences.github.io/ux-prototypes/about-pages-2026/) |
+| `about-pages-2026-v3/` | Updated versions of changes to the About page, Peer Review etc. for the journal site, including an updated homepage banner. Built from `journal-design-system`, frozen copy in `_ds/` | [/ux-prototypes/about-pages-2026-v3/](https://elifesciences.github.io/ux-prototypes/about-pages-2026-v3/) |
 
 ---
 

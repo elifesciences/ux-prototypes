@@ -1,0 +1,11 @@
+/* Current-site look (article page panel): values copied from the live style, not the new type scale */
+.ds-assessment { display: flex; flex-direction: column; gap: var(--space-1); }
+.ds-assessment__panel { background: var(--color-bg-surface); padding: var(--space-6); display: flex; flex-direction: column; gap: var(--space-3); }
+.ds-assessment__title { font-size: 24px; line-height: var(--font-line-height-sm); font-weight: var(--font-weight-semibold); color: var(--color-text-primary); margin-bottom: var(--space-1); }
+.ds-assessment__text { font-size: var(--type-body-size); line-height: var(--type-body-card-line); }
+.ds-assessment__doi { font-size: var(--type-small-size); line-height: var(--type-small-line); color: var(--color-text-secondary); }
+.ds-assessment__more { margin-top: var(--space-3); align-self: flex-start; font-size: var(--type-body-size); font-weight: var(--font-weight-semibold); color: var(--color-text-link); text-decoration: none; }
+.ds-assessment__more:hover { text-decoration: underline; }
+.ds-assessment__caption { font-size: var(--type-small-size); line-height: var(--type-small-line); }
+.ds-assessment__caption a { font-weight: var(--font-weight-bold); color: inherit; }
+@media (max-width: 600px) { .ds-assessment__panel { padding: var(--space-4); } }

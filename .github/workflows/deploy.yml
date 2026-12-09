@@ -22,12 +22,20 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
           cache: npm
-          cache-dependency-path: about-pages-2026/package-lock.json
+          cache-dependency-path: |
+            about-pages-2026/package-lock.json
+            about-pages-2026-v3/package-lock.json
 
       - name: Build About Pages 2026 prototype
         working-directory: about-pages-2026
+        run: |
+          npm ci
+          npm run build
+
+      - name: Build About Pages 2026 v3 prototype
+        working-directory: about-pages-2026-v3
         run: |
           npm ci
           npm run build
@@ -39,6 +47,7 @@ jobs:
           cp index.css _site/
           cp elife-logo-sm.png _site/
           cp -r about-pages-2026/dist/. _site/about-pages-2026
+          cp -r about-pages-2026-v3/dist/. _site/about-pages-2026-v3
 
       - uses: actions/upload-pages-artifact@v3
         with:

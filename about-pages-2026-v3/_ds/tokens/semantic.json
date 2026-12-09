@@ -1,0 +1,450 @@
+{
+  "color": {
+    "text": {
+      "primary": {
+        "$value": "{color.neutral.black}",
+        "$type": "color"
+      },
+      "heading": {
+        "$value": "{color.brand.blue-darker}",
+        "$type": "color"
+      },
+      "secondary": {
+        "$value": "{color.neutral.grey-700}",
+        "$type": "color"
+      },
+      "link": {
+        "$value": "{color.accent.blue}",
+        "$type": "color"
+      },
+      "subject": {
+        "$value": "{color.accent.blue}",
+        "$type": "color"
+      },
+      "on-primary": {
+        "$value": "{color.neutral.white}",
+        "$type": "color"
+      },
+      "orange": {
+        "$value": "{color.brand.orange-text}",
+        "$type": "color"
+      },
+      "teal": {
+        "$value": "{color.brand.teal-text}",
+        "$type": "color"
+      },
+      "eyebrow": {
+        "$value": "{color.accent.blue}",
+        "$type": "color"
+      }
+    },
+    "bg": {
+      "canvas": {
+        "$value": "{color.neutral.white}",
+        "$type": "color"
+      },
+      "surface": {
+        "$value": "{color.neutral.grey-50}",
+        "$type": "color"
+      },
+      "label": {
+        "$value": "{color.neutral.grey-100}",
+        "$type": "color"
+      }
+    },
+    "border": {
+      "divider": {
+        "$value": "{color.neutral.grey-300}",
+        "$type": "color"
+      },
+      "card": {
+        "$value": "{color.neutral.grey-300}",
+        "$type": "color"
+      }
+    },
+    "accent": {
+      "rule": {
+        "$value": "{color.brand.blue-light}",
+        "$type": "color"
+      }
+    },
+    "button": {
+      "primary": {
+        "bg": {
+          "$value": "{color.brand.blue-darker}",
+          "$type": "color"
+        },
+        "bg-hover": {
+          "$value": "{color.brand.blue-darkest}",
+          "$type": "color"
+        },
+        "text": {
+          "$value": "{color.neutral.white}",
+          "$type": "color"
+        }
+      },
+      "secondary": {
+        "bg": {
+          "$value": "{color.neutral.grey-200}",
+          "$type": "color"
+        },
+        "bg-hover": {
+          "$value": "{color.neutral.grey-300}",
+          "$type": "color"
+        },
+        "text": {
+          "$value": "{color.brand.blue-darker}",
+          "$type": "color"
+        }
+      }
+    },
+    "status": {
+      "vor": {
+        "$value": "{color.brand.blue-light}",
+        "$type": "color"
+      },
+      "reviewed-preprint": {
+        "$value": "{color.brand.orange}",
+        "$type": "color"
+      },
+      "revised-preprint": {
+        "$value": "{color.brand.teal}",
+        "$type": "color"
+      }
+    }
+  },
+  "type": {
+    "page-title": {
+      "size": {
+        "$value": "36px",
+        "$type": "dimension"
+      },
+      "line": {
+        "$value": "{font.line-height.sm}",
+        "$type": "number"
+      }
+    },
+    "hero": {
+      "size": {
+        "$value": "36px",
+        "$type": "dimension"
+      },
+      "line": {
+        "$value": "{font.line-height.sm}",
+        "$type": "number"
+      }
+    },
+    "card-heading": {
+      "size": {
+        "$value": "22px",
+        "$type": "dimension"
+      },
+      "line": {
+        "$value": "{font.line-height.md}",
+        "$type": "number"
+      }
+    },
+    "h3": {
+      "size": {
+        "$value": "20px",
+        "$type": "dimension"
+      },
+      "line": {
+        "$value": "{font.line-height.md}",
+        "$type": "number"
+      }
+    },
+    "title-sm": {
+      "size": {
+        "$value": "18px",
+        "$type": "dimension"
+      },
+      "line": {
+        "$value": "{font.line-height.md}",
+        "$type": "number"
+      }
+    },
+    "body": {
+      "size": {
+        "$value": "16px",
+        "$type": "dimension"
+      },
+      "line": {
+        "$value": "{font.line-height.md}",
+        "$type": "number"
+      }
+    },
+    "body-card": {
+      "size": {
+        "$value": "16px",
+        "$type": "dimension"
+      },
+      "line": {
+        "$value": "{font.line-height.lg}",
+        "$type": "number"
+      }
+    },
+    "nav": {
+      "size": {
+        "$value": "14px",
+        "$type": "dimension"
+      },
+      "line": {
+        "$value": "{font.line-height.lg}",
+        "$type": "number"
+      }
+    },
+    "small": {
+      "size": {
+        "$value": "14px",
+        "$type": "dimension"
+      },
+      "line": {
+        "$value": "{font.line-height.md}",
+        "$type": "number"
+      }
+    },
+    "abstract": {
+      "size": {
+        "$value": "14px",
+        "$type": "dimension"
+      },
+      "line": {
+        "$value": "{font.line-height.md}",
+        "$type": "number"
+      }
+    },
+    "label": {
+      "size": {
+        "$value": "12px",
+        "$type": "dimension"
+      },
+      "line": {
+        "$value": "{font.line-height.md}",
+        "$type": "number"
+      }
+    },
+    "subject-link": {
+      "size": {
+        "$value": "16px",
+        "$type": "dimension"
+      },
+      "line": {
+        "$value": "{font.line-height.lg}",
+        "$type": "number"
+      }
+    },
+    "page-title-md": {
+      "size": {
+        "$value": "32px",
+        "$type": "dimension"
+      },
+      "line": {
+        "$value": "{font.line-height.sm}",
+        "$type": "number"
+      }
+    },
+    "page-title-sm": {
+      "size": {
+        "$value": "26px",
+        "$type": "dimension"
+      },
+      "line": {
+        "$value": "{font.line-height.sm}",
+        "$type": "number"
+      }
+    },
+    "section-heading": {
+      "size": {
+        "$value": "16px",
+        "$type": "dimension"
+      },
+      "line": {
+        "$value": "{font.line-height.md}",
+        "$type": "number"
+      }
+    },
+    "link-card-title": {
+      "size": {
+        "$value": "16px",
+        "$type": "dimension"
+      },
+      "line": {
+        "$value": "{font.line-height.lg}",
+        "$type": "number"
+      }
+    },
+    "list-heading": {
+      "size": {
+        "$value": "14px",
+        "$type": "dimension"
+      },
+      "line": {
+        "$value": "{font.line-height.lg}",
+        "$type": "number"
+      },
+      "tracking": {
+        "$value": "0.5px",
+        "$type": "dimension"
+      }
+    },
+    "profile-name": {
+      "size": {
+        "$value": "18px",
+        "$type": "dimension"
+      },
+      "line": {
+        "$value": "{font.line-height.sm}",
+        "$type": "number"
+      }
+    },
+    "hero-display": {
+      "size": {
+        "$value": "50px",
+        "$type": "dimension"
+      },
+      "line": {
+        "$value": "{font.line-height.sm}",
+        "$type": "number"
+      }
+    },
+    "section-title": {
+      "size": {
+        "$value": "26px",
+        "$type": "dimension"
+      },
+      "line": {
+        "$value": "{font.line-height.sm}",
+        "$type": "number"
+      }
+    },
+    "body-lg": {
+      "size": {
+        "$value": "18px",
+        "$type": "dimension"
+      },
+      "line": {
+        "$value": "{font.line-height.lg}",
+        "$type": "number"
+      }
+    },
+    "card-title": {
+      "size": {
+        "$value": "18px",
+        "$type": "dimension"
+      },
+      "line": {
+        "$value": "{font.line-height.sm}",
+        "$type": "number"
+      }
+    },
+    "card-body": {
+      "size": {
+        "$value": "16px",
+        "$type": "dimension"
+      },
+      "line": {
+        "$value": "{font.line-height.lg}",
+        "$type": "number"
+      }
+    }
+  },
+  "size": {
+    "button": {
+      "md": {
+        "pad-y": {
+          "$value": "12px",
+          "$type": "dimension"
+        },
+        "pad-x": {
+          "$value": "24px",
+          "$type": "dimension"
+        }
+      },
+      "sm": {
+        "pad-y": {
+          "$value": "8px",
+          "$type": "dimension"
+        },
+        "pad-x": {
+          "$value": "20px",
+          "$type": "dimension"
+        }
+      },
+      "lg": {
+        "pad-y": {
+          "$value": "14px",
+          "$type": "dimension"
+        },
+        "pad-x": {
+          "$value": "24px",
+          "$type": "dimension"
+        }
+      }
+    },
+    "nav": {
+      "logo-width": {
+        "$value": "108px",
+        "$type": "dimension"
+      }
+    },
+    "rule": {
+      "width": {
+        "$value": "120px",
+        "$type": "dimension"
+      },
+      "height": {
+        "$value": "4px",
+        "$type": "dimension"
+      }
+    },
+    "feature-card": {
+      "text-inset": {
+        "$value": "5px",
+        "$type": "dimension"
+      },
+      "heading-gap": {
+        "$value": "8px",
+        "$type": "dimension"
+      }
+    },
+    "radius-panel": {
+      "$value": "20px",
+      "$type": "dimension"
+    },
+    "quote": {
+      "photo": {
+        "$value": "180px",
+        "$type": "dimension"
+      },
+      "mark": {
+        "$value": "60px",
+        "$type": "dimension"
+      },
+      "photo-sm": {
+        "$value": "120px",
+        "$type": "dimension"
+      }
+    },
+    "info-card": {
+      "pad-top": {
+        "$value": "26px",
+        "$type": "dimension"
+      },
+      "pad-x": {
+        "$value": "30px",
+        "$type": "dimension"
+      },
+      "pad-bottom": {
+        "$value": "30px",
+        "$type": "dimension"
+      }
+    }
+  },
+  "shadow": {
+    "card-hover": {
+      "$value": "0 6px 24px rgba(72, 95, 138, 0.15), 0 2px 10px rgba(72, 95, 138, 0.06)",
+      "$type": "shadow"
+    }
+  }
+}

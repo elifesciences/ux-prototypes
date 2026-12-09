@@ -1,0 +1,593 @@
+{
+  "title": "Leadership team",
+  "intro": "eLife’s editors, early-career advisors, governing board, and executive staff work in concert to realise our mission.",
+  "typeOptions": [
+    "Editorial leadership team",
+    "Executive staff",
+    "Board of directors",
+    "Early-career advisory group"
+  ],
+  "source": "Content from elifesciences.org/about/people (Dec 2026). Headshots: add assets/content/people/<slug>.jpg",
+  "sections": [
+    {
+      "heading": "Editor-in-Chief",
+      "people": [
+        {
+          "slug": "timothy-behrens",
+          "name": "Timothy Behrens",
+          "affiliation": "University of Oxford / University College London, United Kingdom",
+          "subjects": [
+            "Neuroscience"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Deputy editors",
+      "people": [
+        {
+          "slug": "yamini-dalal",
+          "name": "Yamini Dalal",
+          "affiliation": "National Cancer Institute, United States",
+          "subjects": [
+            "Cancer Biology",
+            "Chromosomes and Gene Expression",
+            "Genetics and Genomics"
+          ]
+        },
+        {
+          "slug": "diane-m-harper",
+          "name": "Diane M Harper",
+          "affiliation": "University of Michigan, United States",
+          "subjects": [
+            "Medicine",
+            "Epidemiology and Global Health",
+            "Microbiology and Infectious Disease",
+            "Immunology and Inflammation"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Senior editors",
+      "people": [
+        {
+          "slug": "olujimi-a-ajijola",
+          "crop": "top",
+          "name": "Olujimi A Ajijola",
+          "affiliation": "University of California, Los Angeles, United States",
+          "subjects": [
+            "Medicine"
+          ]
+        },
+        {
+          "slug": "amy-h-andreotti",
+          "name": "Amy H Andreotti",
+          "affiliation": "Iowa State University, United States",
+          "subjects": [
+            "Structural Biology and Molecular Biophysics",
+            "Biochemistry and Chemical Biology"
+          ]
+        },
+        {
+          "slug": "sofia-j-araujo",
+          "name": "Sofia J Araújo",
+          "affiliation": "University of Barcelona, Spain",
+          "subjects": [
+            "Cell Biology",
+            "Developmental Biology",
+            "Neuroscience",
+            "Stem Cells and Regenerative Medicine"
+          ]
+        },
+        {
+          "slug": "matthias-barton",
+          "name": "Matthias Barton",
+          "affiliation": "University of Zurich, Switzerland",
+          "subjects": [
+            "Medicine"
+          ]
+        },
+        {
+          "slug": "balram-bhargava",
+          "name": "Balram Bhargava",
+          "affiliation": "Indian Council of Medical Research, India",
+          "subjects": [
+            "Medicine",
+            "Epidemiology and Global Health"
+          ]
+        },
+        {
+          "slug": "christian-buchel",
+          "name": "Christian Büchel",
+          "affiliation": "University Medical Center Hamburg-Eppendorf, Germany",
+          "subjects": [
+            "Neuroscience",
+            "Medicine"
+          ]
+        },
+        {
+          "slug": "felix-campelo",
+          "name": "Felix Campelo",
+          "affiliation": "Pompeu Fabra University, Spain",
+          "subjects": [
+            "Physics of Living Systems",
+            "Cell Biology",
+            "Structural Biology and Molecular Biophysics"
+          ]
+        },
+        {
+          "slug": "albert-cardona",
+          "name": "Albert Cardona",
+          "affiliation": "University of Cambridge, United Kingdom",
+          "subjects": [
+            "Neuroscience",
+            "Developmental Biology"
+          ]
+        },
+        {
+          "slug": "kathryn-cheah",
+          "name": "Kathryn Cheah",
+          "affiliation": "The University of Hong Kong, Hong Kong SAR China",
+          "subjects": [
+            "Developmental Biology",
+            "Genetics and Genomics"
+          ]
+        },
+        {
+          "slug": "lu-chen",
+          "name": "Lu Chen",
+          "affiliation": "Stanford University, United States",
+          "subjects": [
+            "Neuroscience",
+            "Physiology"
+          ]
+        },
+        {
+          "slug": "murim-choi",
+          "name": "Murim Choi",
+          "affiliation": "Seoul National University College of Medicine, South Korea",
+          "subjects": [
+            "Genetics and Genomics",
+            "Medicine"
+          ]
+        },
+        {
+          "slug": "laura-colgin",
+          "name": "Laura Colgin",
+          "affiliation": "The University of Texas at Austin Center for Learning and Memory, United States",
+          "subjects": [
+            "Neuroscience"
+          ]
+        },
+        {
+          "slug": "jonathan-a-cooper",
+          "name": "Jonathan A Cooper",
+          "affiliation": "Fred Hutchinson Cancer Research Center, United States",
+          "subjects": [
+            "Cell Biology"
+          ]
+        },
+        {
+          "slug": "qiang-cui",
+          "name": "Qiang Cui",
+          "affiliation": "Boston University, United States",
+          "subjects": [
+            "Biochemistry and Chemical Biology",
+            "Structural Biology and Molecular Biophysics",
+            "Physiology"
+          ]
+        },
+        {
+          "slug": "claude-desplan",
+          "name": "Claude Desplan",
+          "affiliation": "New York University, United States",
+          "subjects": [
+            "Developmental Biology",
+            "Evolutionary Biology",
+            "Neuroscience"
+          ]
+        },
+        {
+          "slug": "volker-dotsch",
+          "name": "Volker Dötsch",
+          "affiliation": "Goethe University, Germany",
+          "subjects": [
+            "Structural Biology and Molecular Biophysics",
+            "Biochemistry and Chemical Biology",
+            "Physiology"
+          ]
+        },
+        {
+          "slug": "eduardo-franco",
+          "name": "Eduardo Franco",
+          "affiliation": "McGill University, Canada",
+          "subjects": [
+            "Cancer Biology",
+            "Epidemiology and Global Health",
+            "Medicine"
+          ]
+        },
+        {
+          "slug": "michael-j-frank",
+          "name": "Michael J Frank",
+          "affiliation": "Brown University, United States",
+          "subjects": [
+            "Neuroscience"
+          ]
+        },
+        {
+          "slug": "wendy-s-garrett",
+          "name": "Wendy S Garrett",
+          "affiliation": "Harvard T.H. Chan School of Public Health, United States",
+          "subjects": [
+            "Immunology and Inflammation",
+            "Microbiology and Infectious Disease",
+            "Medicine"
+          ]
+        },
+        {
+          "slug": "joshua-i-gold",
+          "name": "Joshua I Gold",
+          "affiliation": "University of Pennsylvania, United States",
+          "subjects": [
+            "Neuroscience"
+          ]
+        },
+        {
+          "slug": "christopher-l-h-huang",
+          "name": "Christopher L-H Huang",
+          "affiliation": "University of Cambridge, United Kingdom",
+          "subjects": [
+            "Medicine",
+            "Physiology"
+          ]
+        },
+        {
+          "slug": "john-huguenard",
+          "name": "John Huguenard",
+          "affiliation": "Stanford University School of Medicine, United States",
+          "subjects": [
+            "Neuroscience",
+            "Physiology"
+          ]
+        },
+        {
+          "slug": "bavesh-kana",
+          "name": "Bavesh Kana",
+          "affiliation": "University of the Witwatersrand, South Africa",
+          "subjects": [
+            "Microbiology and Infectious Disease"
+          ]
+        },
+        {
+          "slug": "andrew-j-king",
+          "name": "Andrew J King",
+          "affiliation": "University of Oxford, United Kingdom",
+          "subjects": [
+            "Neuroscience"
+          ]
+        },
+        {
+          "slug": "caigang-liu",
+          "crop": "top",
+          "name": "Caigang Liu",
+          "affiliation": "Shengjing Hospital of China Medical University, China",
+          "subjects": [
+            "Medicine",
+            "Cancer Biology"
+          ]
+        },
+        {
+          "slug": "huan-luo",
+          "crop": "top",
+          "name": "Huan Luo",
+          "affiliation": "Peking University, China",
+          "subjects": [
+            "Neuroscience"
+          ]
+        },
+        {
+          "slug": "merritt-maduke",
+          "name": "Merritt Maduke",
+          "affiliation": "Stanford University School of Medicine, United States",
+          "subjects": [
+            "Structural Biology and Molecular Biophysics",
+            "Neuroscience",
+            "Biochemistry and Chemical Biology",
+            "Physiology"
+          ]
+        },
+        {
+          "slug": "tamar-makin",
+          "name": "Tamar Makin",
+          "affiliation": "University College London, United Kingdom",
+          "subjects": [
+            "Neuroscience"
+          ]
+        },
+        {
+          "slug": "andre-f-marquand",
+          "name": "André F Marquand",
+          "affiliation": "Donders Institute, Radboud University / King's College London, Netherlands",
+          "subjects": [
+            "Neuroscience"
+          ]
+        },
+        {
+          "slug": "adele-l-marston",
+          "name": "Adèle L Marston",
+          "affiliation": "University of Edinburgh, United Kingdom",
+          "subjects": [
+            "Cell Biology",
+            "Chromosomes and Gene Expression",
+            "Genetics and Genomics"
+          ]
+        },
+        {
+          "slug": "alan-moses",
+          "name": "Alan Moses",
+          "affiliation": "University of Toronto, Canada",
+          "subjects": [
+            "Computational and Systems Biology",
+            "Evolutionary Biology",
+            "Genetics and Genomics"
+          ]
+        },
+        {
+          "slug": "tony-ng",
+          "name": "Tony Ng",
+          "affiliation": "King's College London, United Kingdom",
+          "subjects": [
+            "Medicine",
+            "Cancer Biology",
+            "Immunology and Inflammation"
+          ]
+        },
+        {
+          "slug": "panayiota-poirazi",
+          "name": "Panayiota Poirazi",
+          "affiliation": "Foundation for Research and Technology–Hellas, Greece",
+          "subjects": [
+            "Neuroscience"
+          ]
+        },
+        {
+          "slug": "lynne-marie-postovit",
+          "name": "Lynne-Marie Postovit",
+          "affiliation": "University of Alberta, Canada",
+          "subjects": [
+            "Cancer Biology",
+            "Cell Biology",
+            "Stem Cells and Regenerative Medicine"
+          ]
+        },
+        {
+          "slug": "sergio-rasmann",
+          "name": "Sergio Rasmann",
+          "affiliation": "University of Neuchâtel, Switzerland",
+          "subjects": [
+            "Ecology",
+            "Plant Biology"
+          ]
+        },
+        {
+          "slug": "satyajit-rath",
+          "name": "Satyajit Rath",
+          "affiliation": "National Institute of Immunology, New Delhi, India",
+          "subjects": [
+            "Immunology and Inflammation",
+            "Physiology"
+          ]
+        },
+        {
+          "slug": "jonathan-roiser",
+          "name": "Jonathan Roiser",
+          "affiliation": "University College London, United Kingdom",
+          "subjects": [
+            "Neuroscience",
+            "Medicine"
+          ]
+        },
+        {
+          "slug": "david-ron",
+          "crop": "top",
+          "name": "David Ron",
+          "affiliation": "Cambridge University, United Kingdom",
+          "subjects": [
+            "Biochemistry and Chemical Biology",
+            "Cell Biology"
+          ]
+        },
+        {
+          "slug": "joshua-t-schiffer",
+          "name": "Joshua T Schiffer",
+          "affiliation": "Fred Hutchinson Cancer Research Center, United States",
+          "subjects": [
+            "Microbiology and Infectious Disease",
+            "Epidemiology and Global Health",
+            "Immunology and Inflammation",
+            "Medicine"
+          ]
+        },
+        {
+          "slug": "john-w-schoggins",
+          "name": "John W Schoggins",
+          "affiliation": "University of Texas Southwestern Medical Center, United States",
+          "subjects": [
+            "Microbiology and Infectious Disease",
+            "Immunology and Inflammation"
+          ]
+        },
+        {
+          "slug": "meredith-c-schuman",
+          "name": "Meredith C Schuman",
+          "affiliation": "University of Zurich, Switzerland",
+          "subjects": [
+            "Ecology",
+            "Plant Biology"
+          ]
+        },
+        {
+          "slug": "sonia-q-sen",
+          "name": "Sonia Q Sen",
+          "affiliation": "Tata Institute for Genetics and Society, India",
+          "subjects": [
+            "Developmental Biology",
+            "Neuroscience",
+            "Stem Cells and Regenerative Medicine"
+          ]
+        },
+        {
+          "slug": "dolores-shoback",
+          "crop": "top",
+          "name": "Dolores Shoback",
+          "affiliation": "University of California, San Francisco, United States",
+          "subjects": [
+            "Medicine",
+            "Physiology"
+          ]
+        },
+        {
+          "slug": "lois-smith",
+          "crop": "top",
+          "name": "Lois Smith",
+          "affiliation": "Harvard Medical School, Children's Hospital Boston, United States",
+          "subjects": [
+            "Developmental Biology",
+            "Medicine",
+            "Neuroscience"
+          ]
+        },
+        {
+          "slug": "dominique-soldati-favre",
+          "name": "Dominique Soldati-Favre",
+          "affiliation": "University of Geneva, Switzerland",
+          "subjects": [
+            "Microbiology and Infectious Disease",
+            "Biochemistry and Chemical Biology",
+            "Cell Biology",
+            "Genetics and Genomics"
+          ]
+        },
+        {
+          "slug": "didier-stainier",
+          "name": "Didier Stainier",
+          "affiliation": "Max Planck Institute for Heart and Lung Research, Germany",
+          "subjects": [
+            "Developmental Biology"
+          ]
+        },
+        {
+          "slug": "lori-sussel",
+          "name": "Lori Sussel",
+          "affiliation": "University of Colorado Anschutz Medical Campus, United States",
+          "subjects": [
+            "Chromosomes and Gene Expression",
+            "Developmental Biology",
+            "Stem Cells and Regenerative Medicine"
+          ]
+        },
+        {
+          "slug": "kenton-j-swartz",
+          "name": "Kenton J Swartz",
+          "affiliation": "National Institute of Neurological Disorders and Stroke, NIH, United States",
+          "subjects": [
+            "Structural Biology and Molecular Biophysics",
+            "Neuroscience",
+            "Biochemistry and Chemical Biology",
+            "Physiology"
+          ]
+        },
+        {
+          "slug": "michael-taffe",
+          "name": "Michael Taffe",
+          "affiliation": "University of California, San Diego, United States",
+          "subjects": [
+            "Neuroscience"
+          ]
+        },
+        {
+          "slug": "tadatsugu-taniguchi",
+          "name": "Tadatsugu Taniguchi",
+          "affiliation": "Research Center for Advanced Science and Technology, The University of Tokyo, Japan",
+          "subjects": [
+            "Immunology and Inflammation"
+          ]
+        },
+        {
+          "slug": "aleksandra-walczak",
+          "name": "Aleksandra Walczak",
+          "affiliation": "Ecole Normale Superieure, France",
+          "subjects": [
+            "Computational and Systems Biology",
+            "Immunology and Inflammation",
+            "Physics of Living Systems"
+          ]
+        },
+        {
+          "slug": "kate-wassum",
+          "name": "Kate Wassum",
+          "affiliation": "University of California, Los Angeles, United States",
+          "subjects": [
+            "Neuroscience"
+          ]
+        },
+        {
+          "slug": "detlef-weigel",
+          "name": "Detlef Weigel",
+          "affiliation": "Max Planck Institute for Developmental Biology, Germany",
+          "subjects": [
+            "Plant Biology",
+            "Genetics and Genomics",
+            "Evolutionary Biology"
+          ]
+        },
+        {
+          "slug": "richard-m-white",
+          "name": "Richard M White",
+          "affiliation": "Ludwig Institute for Cancer Research, University of Oxford, United Kingdom",
+          "subjects": [
+            "Cancer Biology",
+            "Cell Biology",
+            "Developmental Biology",
+            "Medicine"
+          ]
+        },
+        {
+          "slug": "ma-li-wong",
+          "name": "Ma-Li Wong",
+          "affiliation": "State University of New York Upstate Medical University, United States",
+          "subjects": [
+            "Medicine",
+            "Neuroscience"
+          ]
+        },
+        {
+          "slug": "wei-yan",
+          "crop": "top",
+          "name": "Wei Yan",
+          "affiliation": "Washington State University, United States",
+          "subjects": [
+            "Developmental Biology",
+            "Genetics and Genomics",
+            "Medicine"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Founding Editor-in-Chief",
+      "people": [
+        {
+          "slug": "randy-schekman",
+          "name": "Randy Schekman",
+          "affiliation": "HHMI, University of California, Berkeley, United States",
+          "subjects": [
+            "Cell Biology"
+          ]
+        }
+      ]
+    }
+  ]
+}

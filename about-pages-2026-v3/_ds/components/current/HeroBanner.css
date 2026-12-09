@@ -1,0 +1,19 @@
+.ds-hero { padding: 0 var(--space-6); }
+.ds-hero__panel {
+  position: relative; overflow: hidden; max-width: var(--layout-content); margin: 0 auto;
+  display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-5);
+  padding: var(--space-7); background: var(--color-bg-surface); border-radius: var(--radius-card);
+}
+.ds-hero__art { position: absolute; bottom: 0; right: var(--space-7); display: block; pointer-events: none; }
+.ds-hero__title {
+  position: relative; max-width: calc(100% - 252px);
+  font-size: var(--type-hero-size); line-height: var(--type-hero-line); font-weight: var(--font-weight-bold);
+  color: var(--color-text-heading);
+}
+.ds-hero__actions { position: relative; display: flex; flex-wrap: wrap; gap: var(--space-2); }
+@media (max-width: 760px) {
+  .ds-hero { padding: 0 var(--space-4); }
+  .ds-hero__panel { padding: var(--space-5) var(--space-4); }
+  .ds-hero__art { display: none; }
+  .ds-hero__title { max-width: none; font-size: var(--type-card-heading-size); line-height: var(--type-card-heading-line); }
+}

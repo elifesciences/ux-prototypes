@@ -1,0 +1,17 @@
+.ds-quote { max-width: var(--layout-medium); margin: 0 auto; padding: var(--space-7) 0; display: flex; align-items: flex-start; gap: var(--space-8); }
+.ds-quote__photo { flex-shrink: 0; width: var(--size-quote-photo); height: var(--size-quote-photo); margin-top: var(--space-1); border-radius: 50%; overflow: hidden; background: var(--color-bg-label); }
+.ds-quote__photo img { width: 100%; height: 100%; object-fit: cover; }
+.ds-quote__body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: var(--space-3); padding-right: 80px; /* hardcoded on purpose (Chris) */ padding-left: var(--space-2); }
+.ds-quote__text { position: relative; font-size: var(--type-body-size); line-height: var(--type-card-body-line); font-weight: var(--font-weight-semibold); color: var(--color-text-heading); }
+/* big quote marks in the accent-rule blue */
+.ds-quote__text::before, .ds-quote__end::after { font-size: var(--size-quote-mark); line-height: var(--font-line-height-sm); font-weight: var(--font-weight-regular); color: var(--color-accent-rule); }
+.ds-quote__text::before { content: '\201C'; position: absolute; left: calc(-1 * var(--space-5)); top: calc(-1 * var(--space-4)); }
+.ds-quote__end { position: relative; white-space: nowrap; }
+/* closing mark hangs after the last word without affecting line wrapping */
+.ds-quote__end::after { content: '\201D'; position: absolute; left: 100%; top: calc(-1 * var(--space-2)); margin-left: var(--space-4); }
+.ds-quote__attribution { font-size: var(--type-body-size); line-height: var(--type-body-line); font-weight: var(--font-weight-semibold); color: var(--color-text-link); }
+@media (max-width: 760px) {
+  .ds-quote { flex-direction: column; gap: var(--space-5); }
+  .ds-quote__photo { width: 120px; height: 120px; }
+  .ds-quote__body { padding: 0 0 0 var(--space-7); }
+}

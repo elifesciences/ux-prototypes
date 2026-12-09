@@ -1,0 +1,98 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '@ds/components/current/PageHero.jsx';
+import SideNav from '@ds/components/current/SideNav.jsx';
+import GuideSection from '@ds/components/current/GuideSection.jsx';
+// Figma 367:8296 (/for-authors). Copy is PLACEHOLDER drafted by Claude (Dec 9) — needs checking by the Publishing team.
+// Links go to the current author guide; its section anchors weren't verified (only #process is known).
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const guide = 'https://elife-rp.msubmit.net/html/elife-rp_author_instructions.html';
+// Hero uses the wide column so it lines up with the side nav and divider below (Figma, Dec 4).
+const nav = [
+  ['How it works', 'how-it-works'], ['Aims and scope', 'aims-and-scope'], ['Article types', 'article-types'],
+  ['Fees and waivers', 'fees-and-waivers'], ['Submitting your manuscript and files', 'submitting'],
+  ['Revised submissions', 'revised-submissions'], ['Version of Record', 'version-of-record'],
+  ['Data availability', 'data-availability'], ['Co-authorship', 'co-authorship'], ['Media policies', 'media-policies'], ['FAQs', 'faqs'],
+].map(([label, id]) => ({ label, id }));
+---
+<BaseLayout title="Information for authors">
+  <PageHero
+    variant="narrow"
+    wide
+    parent={{ label: 'About eLife', href: '/about' }}
+    title="Information for authors"
+    intro="Everything you need to know about publishing with eLife. From submission through to your final published version of record."
+  />
+
+  <div class="ga">
+    <div class="ga__inner">
+      <aside class="ga__nav"><SideNav items={nav} /></aside>
+      <div class="ga__content">
+        <GuideSection size="md" id="how-it-works" title="How it works">
+          <p>Submit your manuscript, or transfer a preprint from bioRxiv or medRxiv. Our editors, who are all active researchers, decide which submissions to send for peer review, usually within a few weeks.</p>
+          <p>If your paper is reviewed, we publish it as a Reviewed Preprint with the public reviews and an eLife Assessment. You can add a response to the reviews, then revise as many times as you choose. When you’re ready, you can publish a final Version of Record.</p>
+          <p>Read the full <a href={`${base}/about/peer-review`}>peer review and publishing process</a>, or the <a href={`${guide}#process`}>detailed process in our current author guide</a>.</p>
+        </GuideSection>
+        <GuideSection size="md" id="aims-and-scope" title="Aims and scope">
+          <p>eLife publishes research across the life sciences and medicine, from basic biology to clinical studies, epidemiology and computational work. We review papers based on their potential significance and the quality of the evidence, not on predicted impact.</p>
+          <p>See the <a href={guide}>full aims and scope</a> for each subject area and the editors who cover it.</p>
+        </GuideSection>
+        <GuideSection size="md" id="article-types" title="Article types">
+          <p>Most submissions are Research Articles. We also publish Short Reports, Tools and Resources papers, and Research Advances that build on work previously published in eLife.</p>
+          <p>Each type has its own expectations for length and structure. Read the <a href={guide}>full list of article types</a> before you submit.</p>
+        </GuideSection>
+        <GuideSection size="md" id="fees-and-waivers" title="Fees and waivers">
+          <p>The publication fee is US$3,750. It’s payable after peer review, before your paper is first published as a Reviewed Preprint. There’s no fee if your paper isn’t sent for review.</p>
+          <p>Fee waivers are available for anyone who can’t afford to pay, and many institutions have agreements with eLife that cover the fee for their authors. <a href={`${base}/fee-waivers`}>Find out about fee waivers</a> or <a href={`${base}/publishing-agreements`}>check for an institutional agreement</a>.</p>
+        </GuideSection>
+        <GuideSection size="md" id="submitting" title="Submitting your manuscript and files">
+          <p>We don’t require any particular format at first submission. A single PDF with the figures in place is enough for the editors to make a decision about review.</p>
+          <p>Include a short cover letter and suggested reviewers if you have them. You’ll be asked for separate figure, source data and supplementary files later in the process.</p>
+          <p>See <a href={guide}>file and formatting requirements</a> in the current author guide.</p>
+        </GuideSection>
+        <GuideSection size="md" id="revised-submissions" title="Revised submissions">
+          <p>Revisions are optional. You decide which of the reviewers’ points to address, and when to submit a revised version.</p>
+          <p>With your revision, include a response to the reviews. The editor and reviewers then update the eLife Assessment and the reviews where needed, and we publish the new version alongside the earlier ones.</p>
+          <p>Read <a href={guide}>how to submit a revised version</a>.</p>
+        </GuideSection>
+        <GuideSection size="md" id="version-of-record" title="Version of Record">
+          <p>At any point after peer review, you can choose to publish a Version of Record. This is the final, typeset version of your paper, indexed in PubMed, Google Scholar and other major indexes.</p>
+          <p>There’s no further round of review at this stage. You’ll check and approve proofs before publication.</p>
+          <p>Find out <a href={guide}>what to expect when you request a Version of Record</a>.</p>
+        </GuideSection>
+        <GuideSection size="md" id="data-availability" title="Data availability">
+          <p>All data supporting your findings must be available to readers, ideally in an appropriate public repository. Include a data availability statement that says where the data can be found and any restrictions on access.</p>
+          <p>Read our <a href={guide}>data availability policy</a> for recommended repositories and source data requirements.</p>
+        </GuideSection>
+        <GuideSection size="md" id="co-authorship" title="Co-authorship">
+          <p>Everyone listed as an author should have made a substantial contribution to the work and agreed to its submission. We ask you to describe each author’s contribution when you submit.</p>
+          <p>Changes to the author list after submission need the agreement of all authors. See our <a href={guide}>authorship policy</a> for details.</p>
+        </GuideSection>
+        <GuideSection size="md" id="media-policies" title="Media policies">
+          <p>Because reviewed papers are public as soon as they’re published, there’s no embargo on talking about your research. You’re free to discuss your preprint with journalists and on social media at any time.</p>
+          <p>If you’d like help promoting your paper, contact our press team. Read our <a href={guide}>media policy</a>.</p>
+        </GuideSection>
+        <GuideSection size="md" id="faqs" title="FAQs">
+          <p>Answers to common questions, such as how long review takes, whether you can submit elsewhere afterwards, and how eLife Assessments are written.</p>
+          <p>See the <a href={guide}>frequently asked questions</a> in the current author guide.</p>
+        </GuideSection>
+      </div>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  /* Figma: 998 column with top divider, 96 top padding, menu 183 + gap 90→96 + content 645 (+80 right) */
+  .ga { padding: 0 var(--space-6) var(--space-9); }
+  .ga__inner { max-width: var(--layout-text-wide); margin: 0 auto; padding-top: var(--space-9); border-top: 1px solid var(--color-border-divider); display: flex; align-items: flex-start; gap: var(--space-9); }
+  .ga__nav { flex: 0 0 183px; align-self: stretch; }
+  .ga__content { flex: 0 1 645px; display: flex; flex-direction: column; gap: var(--space-7); }
+  /* 16px body text on this page, so tighter paragraph spacing (18) than the default prose (36) */
+  .ga__content :global(.ds-prose__body p + p) { margin-top: var(--space-3); }
+  @media (max-width: 1000px) {
+    .ga { padding: 0 var(--space-4) var(--space-9); }
+    .ga__inner { flex-direction: column; gap: var(--space-6); }
+    .ga__nav { flex-basis: auto; }
+    .ga__nav :global(.ds-side-nav) { position: static; }
+  }
+</style>

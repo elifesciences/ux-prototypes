@@ -1,0 +1,82 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import HeroBanner from '@ds/components/current/HeroBanner.jsx';
+import SubjectPicker from '@ds/components/current/SubjectPicker.jsx';
+import SectionHeading from '@ds/components/current/SectionHeading.jsx';
+import HighlightCard from '@ds/components/current/HighlightCard.jsx';
+import Listing from '@ds/components/current/Listing.jsx';
+import ListingNarrow from '@ds/components/current/ListingNarrow.jsx';
+import Button from '@ds/components/current/Button.jsx';
+import subjects from '@ds/data/subjects.json';
+import highlights from '@ds/data/highlights.json';
+import listings from '@ds/data/listings.json';
+import magazine from '@ds/data/magazine.json';
+// Figma 339:3234 (home)
+// Highlight images are this prototype's own: public/assets/highlight-1…6.png, in grid order.
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const highlightsWithImages = highlights.map((h, i) => ({ ...h, image: `${base}/assets/highlight-${i + 1}.png` }));
+---
+<BaseLayout title="Latest research">
+  <div class="home">
+  <HeroBanner
+    title="Open publishing for pioneering scientists"
+    actions={[
+      { label: 'Browse the latest research', href: '/browse' },
+      { label: 'About eLife', href: '/about', variant: 'secondary' },
+    ]}
+  />
+  <SubjectPicker subjects={subjects} />
+
+  <section class="home-section">
+    <div class="home-inner home-highlights">
+      <SectionHeading>Recent highlights</SectionHeading>
+      <div class="home-highlights__grid">
+        {highlightsWithImages.map((h) => <HighlightCard {...h} />)}
+      </div>
+    </div>
+  </section>
+
+  <section class="home-section">
+    <div class="home-inner home-listings">
+      <div class="home-listings__main">
+        <SectionHeading>Latest Research</SectionHeading>
+        <div class="home-stack">
+          {listings.map((l) => <Listing {...l} />)}
+        </div>
+        <div class="home-load-more"><Button href="#" size="sm" block>Load more</Button></div>
+      </div>
+      <aside class="home-listings__aside">
+        <SectionHeading>Magazine</SectionHeading>
+        <div class="home-stack">
+          {magazine.map((m) => <ListingNarrow {...m} />)}
+        </div>
+        <a class="home-more-link" href="/magazine">See more Magazine articles »</a>
+      </aside>
+    </div>
+  </section>
+  </div>
+</BaseLayout>
+
+<style>
+  /* Vertical spacing between the main homepage sections */
+  .home { display: flex; flex-direction: column; gap: var(--space-8); }
+  .home-section { padding: 0 var(--space-6); }
+  .home-inner { max-width: var(--layout-content); margin: 0 auto; }
+  .home-highlights { display: flex; flex-direction: column; gap: var(--space-5); }
+  .home-highlights__grid { display: grid; grid-template-columns: repeat(3, 1fr); column-gap: var(--space-6); row-gap: var(--space-6); }
+  .home-listings { display: flex; gap: var(--space-9); }
+  .home-listings__main { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: var(--space-5); }
+  .home-listings__aside { flex: 0 0 360px; display: flex; flex-direction: column; gap: var(--space-5); }
+  .home-stack { display: flex; flex-direction: column; gap: var(--space-4); }
+  .home-load-more { padding: var(--space-4) 0; }
+  .home-more-link { font-size: var(--type-small-size); line-height: var(--type-small-line); font-weight: var(--font-weight-semibold); color: var(--color-text-heading); }
+  @media (max-width: 1000px) {
+    .home-highlights__grid { grid-template-columns: repeat(2, 1fr); column-gap: var(--space-4); }
+    .home-listings { flex-direction: column; gap: var(--space-6); }
+    .home-listings__aside { flex-basis: auto; }
+  }
+  @media (max-width: 600px) {
+    .home-section { padding: 0 var(--space-4); }
+    .home-highlights__grid { grid-template-columns: 1fr; }
+  }
+</style>

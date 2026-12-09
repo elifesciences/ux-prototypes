@@ -1,0 +1,44 @@
+---
+import ActionCard from '@ds/components/current/ActionCard.jsx';
+// Figma 388:10402 ("cards" at the end of 364:4624). Also used at the end of /about/peer-review.
+// Used on two pages: move to the DS if it's needed anywhere else.
+// align: the card text lines up with the column above — 'wide' (996, text-wide) or 'text' (784).
+const { align = 'wide' } = Astro.props;
+---
+<section class={`next-steps next-steps--${align}`}>
+  <div class="next-steps__cards">
+    <ActionCard
+      variant="primary"
+      heading="Ready to publish?"
+      paragraphs={['Start a submission, revise, or check the status of existing submissions.']}
+      action={{ label: 'Publish with eLife', href: '/publish-with-elife' }}
+      buttonSize="md"
+    />
+    <ActionCard
+      variant="primary"
+      heading="More information for authors"
+      paragraphs={['What we ask for at submission, and what to expect throughout the process.']}
+      action={{ label: 'Read the author guide', href: '/about/for-authors' }}
+      buttonSize="md"
+    />
+  </div>
+</section>
+
+<style>
+  /* Figma: 96 top/bottom, 60 gap between cards */
+  .next-steps { padding: var(--space-9) var(--space-6); }
+  /* Column = content column above + card padding either side, so the card text and buttons line up with it */
+  .next-steps__cards { max-width: calc(var(--layout-text-wide) + 2 * var(--space-6)); margin: 0 auto; display: flex; gap: var(--space-7); }
+  .next-steps--text .next-steps__cards { max-width: calc(var(--layout-text) + 2 * var(--space-6)); }
+  /* Figma 388:10402 card internals — local to these cards; the shared ActionCard variants are unchanged.
+     48 padding, 36 text→button, 12 heading→body, heading 22 at the sm ratio, body 18 at md. */
+  .next-steps__cards :global(.ds-action-card) { padding: var(--space-6); gap: var(--space-5); }
+  .next-steps__cards :global(.ds-action-card__text) { gap: var(--space-2); }
+  .next-steps__cards :global(.ds-action-card__heading) { line-height: var(--font-line-height-sm); }
+  .next-steps__cards :global(.ds-action-card__body) { font-size: var(--type-body-lg-size); line-height: var(--font-line-height-md); }
+  @media (max-width: 1000px) {
+    .next-steps { padding: var(--space-8) var(--space-4); }
+    .next-steps__cards { flex-direction: column; gap: var(--space-4); }
+    .next-steps__cards :global(.ds-action-card) { padding: var(--space-5); }
+  }
+</style>

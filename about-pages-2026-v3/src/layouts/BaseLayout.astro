@@ -1,0 +1,30 @@
+---
+import '@ds/tokens/build/tokens.css';
+import '@ds/styles/base.css';
+import Nav from '@ds/components/current/Nav.jsx';
+import Footer from '@ds/components/current/Footer.jsx';
+
+interface Props { title?: string }
+const { title = 'eLife' } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+
+// Every page in src/pages is a real route; links anywhere else show "Not part of this prototype".
+const routes = Object.keys(import.meta.glob('../pages/**/*.astro')).map((f) =>
+  f.replace('../pages', '').replace(/\.astro$/, '').replace(/\/index$/, '') || '/'
+);
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>{title} | eLife</title>
+  </head>
+  <body data-proto-base={base} data-proto-routes={JSON.stringify(routes)}>
+    <Nav />
+    <main><slot /></main>
+    <Footer />
+    <script>import '@ds/lib/prototype-links.js';</script>
+  </body>
+</html>

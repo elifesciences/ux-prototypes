@@ -1,0 +1,84 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '@ds/components/current/PageHero.jsx';
+import ProseSection from '@ds/components/current/ProseSection.jsx';
+import AssessmentBox from '@ds/components/current/AssessmentBox.jsx';
+// Figma 364:4590 (/about/elife-assessments). Placeholder copy in [brackets] is Chris's.
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const significance = [
+  ['Landmark', 'findings with profound implications that are expected to have widespread influence.'],
+  ['Fundamental', 'findings that substantially advance our understanding of major research questions.'],
+  ['Important', 'findings that have theoretical or practical implications beyond a single subfield.'],
+  ['Valuable', 'findings that have theoretical or practical implications for a subfield.'],
+  ['Useful', 'findings that substantially advance our understanding of major research questions'],
+];
+const evidence = [
+  ['Exceptional', 'exemplary use of existing approaches that establish new standards for a field.'],
+  ['Compelling', 'evidence that features methods, data and analyses more rigorous than the current state-of-the-art.'],
+  ['Convincing', 'appropriate and validated methodology in line with current state-of-the-art.'],
+  ['Solid', 'methods, data and analyses broadly support the claims with only minor weaknesses.'],
+  ['Incomplete', 'main claims are only partially supported.'],
+  ['Inadequate', 'methods, data and analyses do not support the primary claims.'],
+];
+const termLink = (t) => `${base}/browse?term=${t.toLowerCase()}`;
+const joinTerms = (list) => list.map(([t], i) => ({ t, sep: i === 0 ? '' : i === list.length - 1 ? ' or ' : ', ' }));
+---
+<BaseLayout title="Article-level assessment">
+  <PageHero
+    variant="narrow"
+    parent={{ label: 'About eLife', href: '/about' }}
+    title="Article-level assessment"
+    intro="[Placeholder intro Placeholder intro Placeholder intro Placeholder intro Placeholder intro Placeholder intro Placeholder intro Placeholder intro ]"
+  />
+
+  <section class="as-section">
+    <ProseSection title="Why article-level assessment is important">
+      <p>[Longer intro text about why they are important (i.e. an alternative to JIF, and the role of editors in curating research at eLife (highlighting the best research without rejecting important contributions to science]?]</p>
+    </ProseSection>
+  </section>
+
+  <section class="as-section">
+    <div class="as-stack">
+      <ProseSection title="What is an eLife Assessment?">
+        <p>An eLife Assessment is a summary by the editors of the qualities of any research article published by eLife. Each contains certain terms (in bold) that are used across all papers and subjects to provide a consistent vocabulary for evaluating the significance of the findings, and the strength of evidence presented in the paper.</p>
+        <p>Below is an example eLife Assessment that the editors considered included <strong>landmark</strong> findings, and demonstrated <strong>exceptional</strong> evidence.</p>
+      </ProseSection>
+      <div class="as-example">
+        <AssessmentBox
+          doi="https://doi.org/10.7554/eLife.108224.3.sa0"
+          caption={{ before: 'eLife Assessment of ', linkText: 'Arrayed single-gene perturbations identify drivers of human anterior neural tube closure', href: '#', after: ' by Roya E Huang et al. The Senior Editor was Sonia Q Sen of Tata Institute for Genetics and Society, India, and the Reviewing Editor was Valerie Horsley of Yale University, United States.' }}
+        >
+          <p>This <strong>landmark</strong> study investigates how patterned human gastruloids can provide insights into neural tube closure. Using a screen, they identified positive and negative regulators and defines the epistasis among them using optimization of micro-pattern based gastruloid protocol and CRISPRi. This technical tour de force is <strong>exceptional</strong> and one of the first studies to reveal new knowledge on human development through embryo models.</p>
+        </AssessmentBox>
+      </div>
+    </div>
+  </section>
+
+  <section class="as-section">
+    <ProseSection title="Terms and their meaning" size="md">
+      <p>eLife Assessments use a set of terms to describe the significance of the findings reported in the paper (on a scale ranging from useful to landmark) and the strength of evidence (on a scale ranging from inadequate to exceptional).</p>
+      <h3>Significance of the findings:</h3>
+      <ul>{significance.map(([t, d]) => <li><strong>{t}</strong>: {d}</li>)}</ul>
+      <p>Browse all research considered: {joinTerms(significance).map(({ t, sep }) => <>{sep}<a href={termLink(t)}>{t}</a></>)}.</p>
+      <h3>Strength of evidence:</h3>
+      <ul>{evidence.map(([t, d]) => <li><strong>{t}</strong>: {d}</li>)}</ul>
+      <p>Browse all research considered: {joinTerms(evidence).map(({ t, sep }) => <>{sep}<a href={termLink(t)}>{t}</a></>)}.</p>
+    </ProseSection>
+  </section>
+
+  <section class="as-section">
+    <ProseSection title="Using eLife Assessments">
+      <p>Below are templates for published eLife authors to use their eLife Assessment in their CV, bibliography or for posting on social media.</p>
+    </ProseSection>
+  </section>
+</BaseLayout>
+
+<style>
+  /* Figma: each section 60 top / 100→96 bottom; text → example 39→36 */
+  .as-section { padding: var(--space-7) var(--space-6) var(--space-9); }
+  /* first section after the hero */
+  :global(.ds-page-hero) + .as-section { padding-top: var(--space-9); }
+  .as-stack { display: flex; flex-direction: column; gap: var(--space-5); }
+  .as-example { width: 100%; max-width: var(--layout-text); margin: 0 auto; }
+  @media (max-width: 1000px) { .as-section { padding-left: var(--space-4); padding-right: var(--space-4); } }
+</style>

@@ -1,0 +1,4 @@
+.ds-side-nav { position: sticky; top: var(--space-4); }
+.ds-side-nav ul { list-style: none; display: flex; flex-direction: column; gap: var(--space-3); padding-top: var(--space-1); }
+.ds-side-nav a { font-size: var(--type-body-size); line-height: var(--type-body-line); font-weight: var(--font-weight-semibold); color: var(--color-text-heading); text-decoration: none; text-underline-offset: 3px; }
+.ds-side-nav a:hover { text-decoration: underline; }

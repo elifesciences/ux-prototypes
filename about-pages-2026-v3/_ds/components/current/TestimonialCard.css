@@ -1,0 +1,12 @@
+.ds-testimonial { display: flex; flex-direction: column; gap: var(--space-4); }
+.ds-testimonial__head { display: flex; align-items: center; gap: var(--space-4); }
+.ds-testimonial__photo { flex-shrink: 0; width: var(--size-quote-photo-sm); height: var(--size-quote-photo-sm); border-radius: 50%; overflow: hidden; background: var(--color-bg-label); }
+.ds-testimonial__photo img { width: 100%; height: 100%; object-fit: cover; }
+.ds-testimonial__who { display: flex; flex-direction: column; gap: 0; font-weight: var(--font-weight-semibold); }
+.ds-testimonial__name { font-size: var(--type-card-title-size); line-height: var(--font-line-height-md); color: var(--color-text-heading); }
+.ds-testimonial__affiliation { font-size: var(--type-small-size); line-height: var(--font-line-height-md); color: var(--color-text-link); }
+.ds-testimonial__quote { font-size: var(--type-card-body-size); line-height: var(--type-card-body-line); }
+.ds-testimonial__link { display: inline-flex; align-items: center; gap: var(--space-1); align-self: flex-start; font-weight: var(--font-weight-semibold); color: var(--color-text-heading); text-decoration: none; text-underline-offset: 3px; }
+.ds-testimonial__link .ds-icon { height: 24px; transition: transform .15s; }
+.ds-testimonial__link:hover { text-decoration: underline; }
+.ds-testimonial__link:hover .ds-icon { transform: translateX(3px); }

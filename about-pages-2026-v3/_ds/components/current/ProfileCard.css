@@ -1,0 +1,5 @@
+.ds-profile__img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: center; }
+.ds-profile__img--top { object-position: center top; }
+.ds-profile__img--empty { background: var(--color-bg-label); }
+.ds-profile__name { padding-top: var(--space-2); font-size: var(--type-profile-name-size); line-height: var(--type-profile-name-line); font-weight: var(--font-weight-bold); }
+.ds-profile__affiliation { font-family: var(--font-family-serif); font-size: var(--type-body-size); line-height: var(--type-body-line); margin-bottom: var(--space-4); }

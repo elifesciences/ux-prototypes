@@ -1,0 +1,75 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '@ds/components/current/PageHero.jsx';
+import ProseSection from '@ds/components/current/ProseSection.jsx';
+import InfoCard from '@ds/components/current/InfoCard.jsx';
+import TestimonialCard from '@ds/components/current/TestimonialCard.jsx';
+import Button from '@ds/components/current/Button.jsx';
+import AuthorNextSteps from '../../local/AuthorNextSteps.astro';
+// Figma 364:4624 (/better-for-authors → "Why researchers choose eLife"). Placeholder copy in [brackets] is Chris's.
+// Testimonial photos: add the image to public/assets/ and set photo below (blank circle until then).
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const features = [
+  ['Control over revisions', 'Authors choose which revisions to make before submitting a revised version of their work.'],
+  ['Faster publication', 'Every paper sent for review is published as soon as authors have had time to respond if they want to.'],
+  ['Article-level assessment', 'Every paper gets a rigorous, expert summary of its significance and the strength of evidence presented.'],
+  ['Open peer review', 'Peer review is rigorous, open, and constructive, without unrealistic demands for revisions.'],
+  ['Preprints and transfers', 'We encourage preprinting before publishing with eLife, and support transfers from bioRxiv and medRxiv.'],
+  ['Author proofing', 'Authors have greater control over their final Version of Record, via advanced proofing controls.'],
+];
+const caseStudy = { label: 'Read the full case study', href: '/case-studies' };
+const testimonials = [
+  { name: 'Meike van der Heijden', photo: `${base}/assets/meike.png`, affiliation: 'Virginia Tech', quote: 'This model has many benefits in my mind. But one of the biggest advantages is that the authors have a lot of control in the publication process. I also appreciate the transparency in the reviews and assessment. There is ample opportunity to communicate about the strengths and limitations of the study with the expert reviewers.', link: caseStudy },
+  { name: 'Magdalena Solyga', photo: `${base}/assets/magdalene.png`, affiliation: 'Friedrich Miescher Institute for Biomedical Research, Basel', quote: 'The publishing process was very smooth, and we truly appreciated the freedom it offered alongside the depth of discussion with the reviewers. It felt just as rigorous as traditional peer review – but without the gatekeeping, delays, or pressure to reshape the work around overly broad reviewer demands.', link: caseStudy },
+  { name: 'Rebecca Jordan', photo: `${base}/assets/rebecca.png`, affiliation: 'University of Edinburgh', quote: 'Many highly subjective factors influence opaque peer review processes at prestigious journals, like perceived impact or ‘journal-worthiness’. I was just starting my new lab, so didn’t want my time consumed by reviewer requests that I did not see the need for.', link: caseStudy },
+  { name: 'Ushio Masayuki', photo: `${base}/assets/ushio.png`, affiliation: 'Hong Kong University of Science and Technology', quote: 'Our studies often involve the integration of many different experimental and statistical methods, and the more methods that are used in a paper, the higher the chance the paper will be criticized by the reviewers and go on to be rejected by the journal. eLife’s new model seemed to be a good fit for our paper.', link: caseStudy },
+  { name: 'Roya Huang', affiliation: 'University of California, Berkeley', photo: `${base}/assets/roya-huang.png`, quote: 'I admire eLife’s move away from the impact factor model – I’m glad our work can be judged by its quality and relevance, rather than a publishing metric. It was also empowering to know that any revisions we made would be toward what we knew would be an indexed paper.', link: caseStudy },
+  { name: 'Hironori Funabiki', affiliation: 'Rockefeller University', photo: `${base}/assets/Hironori-Funabiki.png`, quote: 'I was very fortunate to have the two reviewers who both gave constructive criticisms, which significantly improved our manuscript. I still believe that peer review is essential for science, but reviewers are after all free volunteers and cannot be responsible for the content of the paper.', link: caseStudy },
+];
+---
+<BaseLayout title="Why researchers choose eLife">
+  <PageHero
+    variant="narrow"
+    wide
+    parent={{ label: 'About eLife', href: '/about' }}
+    title="Why researchers choose eLife"
+    intro="[Placeholder intro Placeholder intro Placeholder intro Placeholder intro Placeholder intro Placeholder intro Placeholder intro Placeholder intro ]"
+  />
+
+  <section class="wr-features">
+    <ProseSection wide title="Better for authors">
+      <p>[placeholder text for a one line intro]</p>
+    </ProseSection>
+    <div class="wr-features__cards">
+      {features.map(([title, description]) => <InfoCard title={title} description={description} />)}
+    </div>
+  </section>
+
+  <section class="wr-voices">
+    <ProseSection wide title="What our published authors say">
+      <p>[placeholder text for a one line intro]</p>
+    </ProseSection>
+    <div class="wr-voices__grid">
+      {testimonials.map((t) => <TestimonialCard {...t} />)}
+    </div>
+    <div class="wr-voices__more"><Button href="/case-studies" size="md">See the full collection of authors’ experiences</Button></div>
+  </section>
+
+  <AuthorNextSteps />
+</BaseLayout>
+
+<style>
+  /* Figma: features 96 / 100→96, intro → cards 53→48, cards 24 gap; voices 60 / 100→96, grid gaps 100→96 × 120 */
+  section { padding-left: var(--space-6); padding-right: var(--space-6); }
+  .wr-features { padding-top: var(--space-9); padding-bottom: var(--space-9); display: flex; flex-direction: column; gap: var(--space-6); }
+  .wr-features__cards { width: 100%; max-width: 1054px; /* Figma: 3 × 335 + 2 × 24 */ margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-4); }
+  .wr-voices { padding-top: var(--space-7); padding-bottom: var(--space-9); display: flex; flex-direction: column; gap: var(--space-4); }
+  .wr-voices__grid, .wr-voices__more { width: 100%; max-width: var(--layout-text-wide); margin: 0 auto; }
+  .wr-voices__grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-10) var(--space-9); padding: var(--space-6) 0; }
+  @media (max-width: 1000px) {
+    section { padding-left: var(--space-4); padding-right: var(--space-4); }
+    .wr-features__cards { grid-template-columns: 1fr 1fr; }
+    .wr-voices__grid { grid-template-columns: 1fr; gap: var(--space-8); }
+  }
+  @media (max-width: 600px) { .wr-features__cards { grid-template-columns: 1fr; } }
+</style>

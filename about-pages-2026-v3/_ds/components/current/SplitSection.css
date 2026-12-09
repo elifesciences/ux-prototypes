@@ -1,0 +1,6 @@
+.ds-split { max-width: var(--layout-content); margin: 0 auto; display: flex; align-items: flex-start; justify-content: center; gap: var(--space-10); }
+.ds-split__content { flex: 0 1 480px; display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-6); padding-top: var(--space-4); }
+.ds-split__text { display: flex; flex-direction: column; gap: var(--space-3); }
+.ds-split__title { font-size: var(--type-section-title-size); line-height: var(--type-section-title-line); font-weight: var(--font-weight-bold); color: var(--color-text-heading); }
+.ds-split__body { font-size: var(--type-body-lg-size); line-height: var(--type-body-lg-line); }
+@media (max-width: 1000px) { .ds-split { flex-direction: column; align-items: stretch; gap: var(--space-6); } .ds-split__content { flex-basis: auto; } }

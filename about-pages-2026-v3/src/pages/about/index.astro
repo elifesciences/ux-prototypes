@@ -1,0 +1,103 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '@ds/components/current/PageHero.jsx';
+import TextSection from '@ds/components/current/TextSection.jsx';
+import SplitSection from '@ds/components/current/SplitSection.jsx';
+import ProcessSteps from '@ds/components/current/ProcessSteps.jsx';
+import FeatureCard from '@ds/components/current/FeatureCard.jsx';
+import LinkCard from '@ds/components/current/LinkCard.jsx';
+import CtaBanner from '@ds/components/current/CtaBanner.jsx';
+import { whyPublishCards as features } from '../../data/why-publish.js';
+// Figma 363:4095 (/about). Placeholder copy in [brackets] is Chris's.
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+
+const steps = [
+  { label: 'Preprint submission', color: 'green' },
+  { label: 'Peer Review', color: 'pink' },
+  { label: 'eLife version published', color: 'orange' },
+  { label: 'Author revisions', color: 'teal' },
+  { label: 'Version of Record', color: 'blue' },
+];
+const links = [
+  { title: 'Information for authors', description: 'Everything you need to know about publishing with eLife, from submission to Version of Record.', href: '/about/for-authors' },
+  { title: 'Aims and scope', description: 'The research areas eLife covers, and the editors who handle each subject.', href: '/aims-and-scope' },
+  { title: 'For reviewers', description: 'A detailed description of peer review at eLife, including information for reviewers.', href: '/for-reviewers' },
+  { title: 'Institutional publishing agreements', description: 'A guide to institutional publishing agreements for organisations.', href: '/publishing-agreements' },
+  { title: 'For the press', description: 'Press releases, research news and contacts for our media team.', href: '/for-the-press' },
+  { title: 'Annual reports', description: 'Our annual progress, finances and impact. From the eLife Board of Directors.', href: '/annual-reports' },
+];
+---
+<BaseLayout title="About eLife">
+  <PageHero
+    eyebrow="About eLife"
+    title="Where pioneers publish"
+    intro="eLife is a non-profit, open-access journal created to challenge the status quo of scientific publishing. Our peer-review and publishing process provides a faster and fairer alternative to for-profit publishers."
+    art={`${base}/assets/about-hero-rocket.png`} artWidth={590} artLeft={550} artTop={-40}
+  />
+
+  <section class="about-section about-mission">
+    <TextSection
+      title="Changing scientific publishing"
+      paragraphs={['At eLife, we believe... [here we want a longer or couple of paragraphs that are very mission focussed but not the actual mission. Changing things for big reasons but without necessarily going into all the detail, which would follow on the next page. But it’s got to sound daring, and different to everyone else. Perhaps more an intro into the problems we’re solving...].']}
+      action={{ label: 'Read about eLife’s mission', href: '/about/mission' }}
+    />
+  </section>
+
+  <section class="about-section about-model">
+    <SplitSection
+      title="The eLife Model"
+      paragraphs={['Our peer-review and publishing model.... [succinctly explain why it is different and better. Is the existing messaging good enough? Do we need to highlight the eLife Assessment more here?]']}
+      action={{ label: 'How our process works', href: '/about/peer-review' }}
+    >
+      <ProcessSteps steps={steps} panel />
+    </SplitSection>
+  </section>
+
+  <section class="about-section about-why">
+    <TextSection title="Why publish with eLife" paragraphs={['[placeholder intro text to this section. Can skip if needed and just keep the heading].']} />
+    <div class="about-why__cards">
+      {features.map((f) => <FeatureCard {...f} />)}
+    </div>
+  </section>
+
+  <section class="about-section about-links">
+    <div class="about-links__inner">
+      <h2 class="about-links__label">Useful links</h2>
+      <div class="about-links__grid">
+        {links.map((l) => <LinkCard variant="plain" {...l} />)}
+      </div>
+    </div>
+  </section>
+
+  <section class="about-section about-cta">
+    <CtaBanner
+      title="Where pioneers publish"
+      text="Publishing with eLife is faster, and each paper gets a fair assessment from experts, who care more about the science than protecting journal prestige."
+      action={{ label: 'Publish with eLife', href: '/publish-with-elife' }}
+    />
+  </section>
+</BaseLayout>
+
+<style>
+  /* Section spacing from Figma, snapped to the scale (150→144, 200→192, 180→192, 90→96) */
+  .about-section { padding-left: var(--space-6); padding-right: var(--space-6); }
+  .about-mission { padding-top: var(--space-11); padding-bottom: var(--space-13); }
+  .about-model   { padding-top: var(--space-13); padding-bottom: var(--space-13); }
+  .about-why     { padding-top: var(--space-13); padding-bottom: var(--space-13); display: flex; flex-direction: column; gap: var(--space-6); }
+  .about-links   { padding-top: var(--space-9); padding-bottom: var(--space-9); }
+  .about-cta     { padding-top: var(--space-11); padding-bottom: var(--space-11); }
+
+  .about-why__cards { max-width: var(--layout-content); width: 100%; margin: 0 auto; padding: var(--space-4) var(--space-4) 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-7) var(--space-8); }
+
+  .about-links__inner { max-width: var(--layout-medium); margin: 0 auto; display: flex; flex-direction: column; gap: var(--space-5); }
+  .about-links__label { padding-left: var(--space-5); font-size: var(--type-card-title-size); line-height: var(--type-body-lg-line); font-weight: var(--font-weight-semibold); color: var(--color-text-secondary); }
+  .about-links__grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-4); align-items: start; }
+
+  @media (max-width: 1000px) {
+    .about-section { padding-left: var(--space-4); padding-right: var(--space-4); }
+    .about-mission, .about-model, .about-why { padding-top: var(--space-9); padding-bottom: var(--space-9); }
+    .about-why__cards { grid-template-columns: 1fr 1fr; gap: var(--space-6) var(--space-4); padding: 0; }
+    .about-links__grid { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 600px) { .about-why__cards { grid-template-columns: 1fr; } }
+</style>

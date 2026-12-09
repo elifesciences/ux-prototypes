@@ -1,0 +1,2 @@
+.ds-footer { background: var(--color-bg-surface); padding: var(--space-9) var(--space-6); text-align: center; margin-top: var(--space-9); min-height: 600px; }
+.ds-footer a { font-weight: var(--font-weight-semibold); color: var(--color-text-primary); }

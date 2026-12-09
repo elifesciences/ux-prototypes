@@ -1,0 +1,21 @@
+.ds-feature-card {
+  position: relative; display: flex; flex-direction: column; gap: var(--space-4);
+  /* hover container: padding sits outside the content via negative margin, so layout is unchanged */
+  margin: calc(-1 * var(--space-4)); padding: var(--space-4) var(--space-4) var(--space-5);
+  border-radius: var(--radius-2xl); background: transparent; box-shadow: none;
+  transition: background-color .15s, box-shadow .15s;
+}
+.ds-feature-card:hover { background: var(--color-bg-canvas); box-shadow: var(--shadow-card-hover); }
+.ds-feature-card__img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: var(--radius-card); }
+.ds-feature-card__img--empty { background: var(--color-bg-label); }
+.ds-feature-card__text { flex: 1; display: flex; flex-direction: column; justify-content: space-between; gap: var(--space-4); padding-left: var(--size-feature-card-text-inset); }
+.ds-feature-card__copy { display: flex; flex-direction: column; gap: var(--size-feature-card-heading-gap); }
+.ds-feature-card__title { font-size: var(--type-card-title-size); line-height: var(--type-card-title-line); font-weight: var(--font-weight-bold); color: var(--color-text-heading); }
+.ds-feature-card__desc { font-size: var(--type-card-body-size); line-height: var(--type-card-body-line); }
+.ds-feature-card__link { display: inline-flex; align-items: center; gap: var(--space-1); align-self: flex-start; font-weight: var(--font-weight-medium); color: var(--color-text-heading); text-decoration: none; }
+/* whole card clickable: stretch the link over the card */
+.ds-feature-card__link::after { content: ''; position: absolute; inset: 0; border-radius: inherit; }
+.ds-feature-card__link .ds-icon { height: 24px; transition: transform .15s; }
+/* card hover: link gains underline + arrow nudges (same as the Publish page link cards) */
+.ds-feature-card:hover .ds-feature-card__link { text-decoration: underline; text-underline-offset: 3px; }
+.ds-feature-card:hover .ds-feature-card__link .ds-icon { transform: translateX(3px); }

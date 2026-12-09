@@ -1,0 +1,83 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '@ds/components/current/PageHero.jsx';
+import ProseSection from '@ds/components/current/ProseSection.jsx';
+import InfoCard from '@ds/components/current/InfoCard.jsx';
+import ProcessStep from '@ds/components/current/ProcessStep.jsx';
+import AuthorNextSteps from '../../local/AuthorNextSteps.astro';
+// Figma 364:5549 (/about/peer-review)
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+<BaseLayout title="Peer review and publishing at eLife">
+  <PageHero
+    variant="narrow"
+    parent={{ label: 'About eLife', href: '/about' }}
+    title="Peer review and publishing at eLife"
+    intro="The eLife model is focussed on the fast and constructive assessment of already published research (preprints). This post-publication review is fairer for authors, and better for science."
+  />
+
+  <section class="pr-features">
+    <ProseSection title="The eLife Model">
+      <p>eLife’s process is different to traditional journals. Our expert editors prioritise the importance of the research to scientific progress, over gatekeeping or prestige.</p>
+    </ProseSection>
+    <div class="pr-features__cards">
+      <InfoCard title="Faster publication" description="The first eLife version is published soon after peer reviews are received." />
+      <InfoCard title="eLife assessment" description="Editors provide a rigorous assessment of the qualities of each paper published." />
+      <InfoCard title="Optional revisions" description="Authors decide the changes they want to make after peer review." />
+    </div>
+  </section>
+
+  <section class="pr-notes">
+    <ProseSection title="How it works">
+      <p>Our peer review and publishing process has 5 main steps. For more information on how to publish with eLife, read our <a href={`${base}/about/for-authors`}>Guidelines for authors</a>.</p>
+    </ProseSection>
+
+    <div class="pr-steps">
+      <ProcessStep number={1} color="green" title="Preprint Submission">
+        <p>We ask that authors post their manuscript as a preprint, either before submitting their research to publish with eLife, or after it is sent for peer review. For submissions sent for peer review without a preprint, we can post a preprint to bioRxiv on authors’ behalf.</p>
+        <p>Alternatively you can transfer a preprint directly from <a href="https://www.biorxiv.org/" target="_blank" rel="noopener">bioRxiv</a> or <a href="https://www.medrxiv.org/" target="_blank" rel="noopener">medRxiv</a> after posting it.</p>
+      </ProcessStep>
+      <ProcessStep number={2} color="pink" title="Peer review">
+        <p>eLife editors – who are all active researchers – discuss new submissions and decide which will be peer reviewed. The criteria used by the editors are discussed in “<a href="https://elifesciences.org/articles/100571" target="_blank" rel="noopener">How and why eLife selects papers for peer review</a>”.</p>
+        <p>Reviewers each provide a public review of the strengths and weaknesses for our readers, and a set of private recommendations sent to authors. They are not asked to comment on whether the research should be published or not.</p>
+      </ProcessStep>
+      <ProcessStep number={3} color="orange" title="eLife version published">
+        <p>Version one of the research is published, which is an eLife version of the submitted preprint or manuscript, plus the peer reviews (and any response from authors), along with The eLife Assessment from the editor, which summarises the potential significance and strength of evidence of the research. Learn more about <a href={`${base}/about/assessments`}>why we publish eLife Assessments</a>.</p>
+        <p>Authors are able to provide a public response for inclusion with the peer reviews, but this first version is published before authors submit a revised version of their work.</p>
+      </ProcessStep>
+      <ProcessStep number={4} color="teal" title="Author revisions">
+        <p>Authors submit a revised version of their article when they are ready, and the editor and the peer reviewers will update the eLife assessment and the peer reviews as necessary to reflect the changes.</p>
+        <p>Version two of the Reviewed Preprint will include the revised preprint, an eLife assessment and peer reviews (updated as appropriate), and a response from the authors.</p>
+      </ProcessStep>
+      <ProcessStep number={5} color="blue" title="Version of Record">
+        <p>At any point following peer review, the authors can choose to publish their article as a full journal article (the Version of Record) to mark the end of the review and publication process.</p>
+        <p>The Version of Record is then indexed in PubMed, Google Scholar and other major indexes. Authors have greater proofing control over this final stage, but in most cases the scientific content of the research remains unchanged from the previous version (i.e. there is not a final stage of revision or peer review).</p>
+      </ProcessStep>
+    </div>
+
+    <ProseSection title="Fees, waivers and publishing agreements">
+      <p>eLife’s publication fee is $3750, and is payable after peer review, before the first version is published.</p>
+      <p>Fee waivers are available for anyone who cannot afford to pay, and many institutions have agreements with eLife to cover the publication fee for affiliated authors.</p>
+      <p><a href={`${base}/fee-waivers`}>Find out more about fee waivers</a>, or <a href={`${base}/publishing-agreements`}>check if your institution has a publishing agreement</a>.</p>
+    </ProseSection>
+  </section>
+
+  <AuthorNextSteps />
+</BaseLayout>
+
+<style>
+  /* Page-specific exception: smaller hero title so it fits on one line. Hardcoded on purpose — replace with clamp() later. */
+  @media (min-width: 601px) { :global(.ds-page-hero__title) { font-size: 45px; } }
+  @media (min-width: 1001px) { :global(.ds-page-hero__title) { white-space: nowrap; } }
+  /* Figma spacing snapped: features 60 / 100→96, gap 39→36; notes 60 / 90→96, gaps 120 */
+  section { padding-left: var(--space-6); padding-right: var(--space-6); }
+  .pr-features { padding-top: var(--space-9); padding-bottom: var(--space-9); display: flex; flex-direction: column; gap: var(--space-6); }
+  .pr-features__cards { width: 100%; max-width: 848px; /* Figma: 3 × 266.67 + 2 × 24 */ margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-4); }
+  .pr-notes { padding-top: var(--space-7); padding-bottom: var(--space-9); display: flex; flex-direction: column; gap: var(--space-10); }
+  .pr-steps { width: 100%; max-width: var(--layout-text); margin: 0 auto; display: flex; flex-direction: column; gap: var(--space-6); }
+  @media (max-width: 1000px) {
+    section { padding-left: var(--space-4); padding-right: var(--space-4); }
+    .pr-features__cards { grid-template-columns: 1fr; }
+    .pr-notes { gap: var(--space-8); }
+  }
+</style>

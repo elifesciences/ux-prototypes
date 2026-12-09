@@ -1,0 +1,25 @@
+.ds-link-card {
+  flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: var(--space-1);
+  padding: var(--space-4) var(--space-5); border: 1px solid var(--color-border-card); border-radius: var(--radius-card);
+  background: var(--color-bg-canvas); color: var(--color-text-primary); text-decoration: none;
+  transition: border-color .15s, background-color .15s;
+}
+.ds-link-card:hover { border-color: var(--color-accent-rule); background: var(--color-bg-surface); }
+.ds-link-card__title {
+  display: flex; align-items: center; gap: var(--space-1); font-size: var(--type-link-card-title-size); line-height: var(--type-link-card-title-line);
+  font-weight: var(--font-weight-semibold); color: var(--color-text-heading);
+}
+.ds-link-card__title .ds-icon { transition: transform .15s; }
+.ds-link-card:hover .ds-link-card__title .ds-icon { transform: translateX(3px); }
+.ds-link-card__desc { font-size: var(--type-small-size); line-height: var(--type-small-line); }
+@media (max-width: 480px) { .ds-link-card { padding: var(--space-3) var(--space-4); } .ds-link-card__title { font-size: var(--type-small-size); line-height: var(--type-small-line); } }
+
+/* plain variant (About page useful links) */
+.ds-link-card--plain { border-color: transparent; padding: var(--space-4) var(--space-5); gap: var(--size-feature-card-heading-gap); }
+/* hover matches the About FeatureCards: white panel + card shadow, title underlines, arrow nudges */
+.ds-link-card--plain { transition: box-shadow .15s, background-color .15s; }
+.ds-link-card--plain:hover { border-color: transparent; background: var(--color-bg-canvas); box-shadow: var(--shadow-card-hover); }
+.ds-link-card--plain:hover .ds-link-card__title { text-decoration: underline; text-underline-offset: 3px; }
+.ds-link-card--plain .ds-link-card__title { font-size: var(--type-card-title-size); line-height: var(--type-card-title-line); font-weight: var(--font-weight-bold); }
+.ds-link-card--plain .ds-link-card__title .ds-icon { height: 24px; }
+.ds-link-card--plain .ds-link-card__desc { font-size: var(--type-card-body-size); line-height: var(--type-card-body-line); }

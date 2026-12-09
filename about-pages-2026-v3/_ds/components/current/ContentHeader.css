@@ -1,0 +1,9 @@
+.ds-content-header { text-align: center; padding-bottom: var(--space-4); border-bottom: 1px solid var(--color-border-divider); }
+.ds-content-header__crumbs { list-style: none; display: flex; gap: var(--space-2); text-align: left; font-size: var(--type-body-size); line-height: var(--type-body-line); margin-bottom: var(--space-4); }
+.ds-content-header__crumbs li + li::before { content: '|'; margin-right: var(--space-2); }
+.ds-content-header__crumbs a { color: inherit; text-decoration: none; }
+.ds-content-header__crumbs a:hover { text-decoration: underline; }
+/* Current-site style, copied from elifesciences.org — hardcoded on purpose, not part of the type scale */
+.ds-content-header__title { font-size: 46px; line-height: 72px; font-weight: var(--font-weight-bold); color: var(--color-text-primary); margin-bottom: var(--space-4); }
+.ds-content-header__intro { font-weight: var(--font-weight-medium); margin-bottom: var(--space-4); }
+@media (max-width: 600px) { .ds-content-header__title { font-size: var(--type-page-title-md-size); line-height: var(--type-page-title-md-line); } }

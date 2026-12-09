@@ -1,0 +1,8 @@
+[
+  { "slug": "selecting-splice-sites", "title": "Selecting splice sites", "description": "A splicing factor called Fyv6 controls the selection of 3ʹ splice sites in yeast.", "type": "Research Article" },
+  { "slug": "molecular-matchmakers", "title": "Molecular matchmakers", "description": "Interactions between an effector protein produced by pathogenic bacteria and a plant transcription factor influence female attraction.", "type": "Research Article" },
+  { "slug": "equity-diversity-inclusion", "title": "Equity, diversion, inclusion", "description": "eLife has published its eighth report on its work to address inequities in research and publishing.", "type": "Collection" },
+  { "slug": "body-size-urban-survival", "title": "Body size and urban survival", "description": "A global study of 30,000 species reveals how body size affects whether wildlife thrives or struggles in cities.", "type": "Research Article" },
+  { "slug": "science-under-threat", "title": "Science under threat", "description": "How should the scientific community respond to ideological attacks on science?", "type": "Inside eLife" },
+  { "slug": "mapping-regulatory-dna", "title": "Mapping Regulatory DNA", "description": "Cis-regulatory elements in the large genome of Parhyale hawaiensis can be identified by integrating chromatin accessibility and sequence conservation data.", "type": "Research Article" }
+]

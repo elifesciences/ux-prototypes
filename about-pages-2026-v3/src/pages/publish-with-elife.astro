@@ -1,0 +1,59 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeading from '@ds/components/current/PageHeading.jsx';
+import ActionCard from '@ds/components/current/ActionCard.jsx';
+import LinkCard from '@ds/components/current/LinkCard.jsx';
+// Layout/spacing from submit-your-research-update; buttons + copy from Figma 360:3889.
+---
+<BaseLayout title="Publishing with eLife">
+  <PageHeading title="Publishing with eLife" />
+  <div class="publish">
+    <div class="publish__cards">
+      <ActionCard
+        variant="primary"
+        heading="Submit your research"
+        paragraphs={[
+          'Start a new submission, publish a revised version, or check status of an existing submission.',
+          { text: 'We welcome new submissions in all areas of the life sciences and medicine, and ask that all submissions sent for peer review are also posted as a preprint.', extra: true },
+        ]}
+        action={{ label: 'Go to eLife’s submission system', href: 'https://reviewer.elifesciences.org', external: true }}
+      />
+      <ActionCard
+        heading="How it works"
+        paragraphs={[
+          'Publishing with eLife is different. We do not reject or accept papers based on peer review.',
+          { text: 'Instead, every paper we send for review is published as a Reviewed Preprint and receives an assessment from eLife’s editors.', extra: true },
+        ]}
+        action={{ label: 'More about The eLife Model', href: '/about/peer-review' }}
+      />
+    </div>
+    <div class="publish__links">
+      <LinkCard title="Read the Author guide" description="Full details of what’s required and what to expect when publishing with eLife." href="/about/for-authors" />
+      <LinkCard title="Publishing agreements" description="Check if your institution has an agreement with eLife that covers your publishing fee." href="/publishing-agreements" />
+      <LinkCard title="Why publish with eLife?" description="Hear why researchers around the world recommend publishing with eLife." href="/about/why-researchers-choose-elife" />
+    </div>
+    <p class="publish__legacy">To submit Scientific Correspondence, please use <a href="#">our legacy submission system</a>.</p>
+  </div>
+</BaseLayout>
+
+<style>
+  .publish {
+    max-width: calc(var(--layout-narrow) + 2 * var(--space-4)); margin: 0 auto;
+    padding: clamp(var(--space-6), 33.7px + 3.21vw, var(--space-9)) var(--space-4) 0;
+  }
+  .publish__cards, .publish__links { display: flex; align-items: stretch; }
+  .publish__cards { gap: var(--space-6); margin-bottom: var(--space-6); }
+  .publish__links { gap: var(--space-4); }
+  .publish__legacy {
+    padding-top: var(--space-9); text-align: center;
+    font-size: var(--type-small-size); line-height: var(--type-small-line); color: var(--color-text-secondary);
+  }
+  .publish__legacy a { color: inherit; text-underline-offset: 2px; }
+  .publish__legacy a:hover { color: var(--color-text-heading); }
+  @media (max-width: 1000px) {
+    .publish__cards, .publish__links { flex-direction: column; }
+    .publish__cards { gap: var(--space-4); margin-bottom: var(--space-4); }
+    .publish__links { gap: var(--space-2); }
+    .publish__legacy { padding-top: var(--space-6); }
+  }
+</style>
