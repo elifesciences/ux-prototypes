@@ -23,6 +23,7 @@ function show() {
 document.addEventListener('click', (e) => {
   const a = e.target.closest('a[href]');
   if (!a || a.target === '_blank' || e.metaKey || e.ctrlKey) return;
+  if (a.hasAttribute('data-proto-exit')) return; // links that leave the prototype (e.g. footer → prototypes index)
   const href = a.getAttribute('href');
   if (href === '#' || href === '') { e.preventDefault(); show(); return; }
   if (href.startsWith('#')) return; // in-page anchors

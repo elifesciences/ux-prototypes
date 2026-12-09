@@ -4,7 +4,7 @@ import './Footer.css';
 export default function Footer({ repoHref = '/ux-prototypes/' }) {
   return (
     <footer className="ds-footer">
-      <p>This is a prototype. <a href={repoHref}>Return to the prototype repo</a>.</p>
+      <p>This is a prototype. <a href={repoHref} data-proto-exit>Return to the prototype repo</a>.</p>
     </footer>
   );
 }
